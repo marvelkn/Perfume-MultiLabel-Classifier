@@ -1,0 +1,1301 @@
+{
+  "source": "Sharma 2021a",
+  "compounds": [
+    {
+      "name": "(2s)-2-methylheptanoate",
+      "smiles": "CCCCC[C@H](C)C(=O)[O-]",
+      "aliases": [],
+      "cid": 6999929,
+      "molecularFormula": "C8H15O2-",
+      "id": "demo-sharma-a-41453ce84446b015"
+    },
+    {
+      "name": "(3e,6e)-octa-3,6-dien-2-one",
+      "smiles": "C/C=C/C/C=C/C(C)=O",
+      "aliases": [],
+      "cid": 6434070,
+      "molecularFormula": "C8H12O",
+      "id": "demo-sharma-a-a84d4cb10c65e3d7"
+    },
+    {
+      "name": "(e)-3-methylpent-3-en-2-one",
+      "smiles": "C/C=C(\\C)C(C)=O",
+      "aliases": [],
+      "cid": 5364579,
+      "molecularFormula": "C6H10O",
+      "id": "demo-sharma-a-aa0e4f20a9427f7c"
+    },
+    {
+      "name": "(e)-4,5-epoxy-2-undecenal",
+      "smiles": "CCCCCCC1OC1/C=C/C=O",
+      "aliases": [],
+      "cid": 102001804,
+      "molecularFormula": "C11H18O2",
+      "id": "demo-sharma-a-76b62b5850b17ab9"
+    },
+    {
+      "name": "1,1,2-trichloro-3,3,3-trifluoropropene",
+      "smiles": "FC(F)(F)C(Cl)=C(Cl)Cl",
+      "aliases": [],
+      "cid": 67938,
+      "molecularFormula": "C3Cl3F3",
+      "id": "demo-sharma-a-7e6bdb4c438f3923"
+    },
+    {
+      "name": "1,2,4,5-tetramethylbenzene",
+      "smiles": "Cc1cc(C)c(C)cc1C",
+      "aliases": [],
+      "cid": 7269,
+      "molecularFormula": "C10H14",
+      "id": "demo-sharma-a-dd5b0229099dcd74"
+    },
+    {
+      "name": "1,2,4-trimethylbenzene",
+      "smiles": "Cc1ccc(C)c(C)c1",
+      "aliases": [],
+      "cid": 7247,
+      "molecularFormula": "C9H12",
+      "id": "demo-sharma-a-17434cef31bf2579"
+    },
+    {
+      "name": "1,3-diacetin",
+      "smiles": "CC(=O)OCC(O)COC(C)=O",
+      "aliases": [],
+      "cid": 66924,
+      "molecularFormula": "C7H12O5",
+      "id": "demo-sharma-a-c571aba00f35f936"
+    },
+    {
+      "name": "1,3-dibenzoyloxybenzene",
+      "smiles": "O=C(Oc1cccc(OC(=O)c2ccccc2)c1)c1ccccc1",
+      "aliases": [],
+      "cid": 66742,
+      "molecularFormula": "C20H14O4",
+      "id": "demo-sharma-a-1bdcffa14559349d"
+    },
+    {
+      "name": "1,3-dioxolane, 4,5-dimethyl-2-phenyl-",
+      "smiles": "CC1OC(c2ccccc2)OC1C",
+      "aliases": [],
+      "cid": 221639,
+      "molecularFormula": "C11H14O2",
+      "id": "demo-sharma-a-6a2bd9b2d62aff1e"
+    },
+    {
+      "name": "1,3-pentadiene",
+      "smiles": "C=C/C=C/C",
+      "aliases": [],
+      "cid": 62204,
+      "molecularFormula": "C5H8",
+      "id": "demo-sharma-a-29d9b703e94abd7d"
+    },
+    {
+      "name": "1,4-dichlorobenzene",
+      "smiles": "Clc1ccc(Cl)cc1",
+      "aliases": [],
+      "cid": 4685,
+      "molecularFormula": "C6H4Cl2",
+      "id": "demo-sharma-a-c51ef5b002d9675b"
+    },
+    {
+      "name": "1,5,5-trimethylcyclohexene",
+      "smiles": "CC1=CCCC(C)(C)C1",
+      "aliases": [],
+      "cid": 79032,
+      "molecularFormula": "C9H16",
+      "id": "demo-sharma-a-51ae85bc298cf0de"
+    },
+    {
+      "name": "1-(1-hydroxypropoxy)propan-1-ol",
+      "smiles": "CCC(O)OC(O)CC",
+      "aliases": [],
+      "cid": 6537503,
+      "molecularFormula": "C6H14O3",
+      "id": "demo-sharma-a-4893ff1b95fe39ed"
+    },
+    {
+      "name": "1-(4-methylthiazol-2-yl)ethanone",
+      "smiles": "CC(=O)c1nc(C)cs1",
+      "aliases": [],
+      "cid": 5324797,
+      "molecularFormula": "C6H7NOS",
+      "id": "demo-sharma-a-5184aab33ec3c2a3"
+    },
+    {
+      "name": "1-aminopropan-2-ol",
+      "smiles": "CC(O)CN",
+      "aliases": [],
+      "cid": 4,
+      "molecularFormula": "C3H9NO",
+      "id": "demo-sharma-a-428b5983d0f6750d"
+    },
+    {
+      "name": "1-methylpiperidine",
+      "smiles": "CN1CCCCC1",
+      "aliases": [],
+      "cid": 12291,
+      "molecularFormula": "C6H13N",
+      "id": "demo-sharma-a-f194471fbd55b89d"
+    },
+    {
+      "name": "1-propenylallyl disulfide",
+      "smiles": "C=CC(C=CC)SSC(C=C)C=CC",
+      "aliases": [],
+      "cid": 57357963,
+      "molecularFormula": "C12H18S2",
+      "id": "demo-sharma-a-6ba7cf4690b1d321"
+    },
+    {
+      "name": "10-gingerol",
+      "smiles": "CCCCCCCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1",
+      "aliases": [],
+      "cid": 168115,
+      "molecularFormula": "C21H34O4",
+      "id": "demo-sharma-a-378ad3e8f7896aa9"
+    },
+    {
+      "name": "110-98-5",
+      "smiles": "CC(O)COCC(C)O",
+      "aliases": [],
+      "cid": 8087,
+      "molecularFormula": "C6H14O3",
+      "id": "demo-sharma-a-28ecef7a946ddfe9"
+    },
+    {
+      "name": "121432-33-5",
+      "smiles": "CCC(C)CNCN=O",
+      "aliases": [],
+      "cid": 21151089,
+      "molecularFormula": "C6H14N2O",
+      "id": "demo-sharma-a-20032865bfe1792c"
+    },
+    {
+      "name": "131812-67-4",
+      "smiles": "CC1COC(C)(c2ccc3c(c2)C(C)(C)CCC3(C)C)O1",
+      "aliases": [],
+      "cid": 3034278,
+      "molecularFormula": "C19H28O2",
+      "id": "demo-sharma-a-8cc576c9c8ace590"
+    },
+    {
+      "name": "1321-30-8",
+      "smiles": "CCOC(=O)/C=C(\\CC(=O)O)C(=O)O",
+      "aliases": [],
+      "cid": 20831806,
+      "molecularFormula": "C8H10O6",
+      "id": "demo-sharma-a-fe4a19a3b07e6eb3"
+    },
+    {
+      "name": "156324-82-2",
+      "smiles": "CC(O)COC(=O)OC1CC(C)CCC1C(C)C",
+      "aliases": [],
+      "cid": 10199055,
+      "molecularFormula": "C14H26O4",
+      "id": "demo-sharma-a-39cd5b9ef8d0d47f"
+    },
+    {
+      "name": "2(or 5)-ethyl-4-hydroxy-5(or 2)-methyl-3(2h)-furanone",
+      "smiles": "CCC1OC=C(CO)C1=O",
+      "aliases": [],
+      "cid": 3066538,
+      "molecularFormula": "C7H10O3",
+      "id": "demo-sharma-a-7256749077dfc07f"
+    },
+    {
+      "name": "2,3,4-trimethyl-3-pentanol",
+      "smiles": "CC(C)C(C)(O)C(C)C",
+      "aliases": [],
+      "cid": 520484,
+      "molecularFormula": "C8H18O",
+      "id": "demo-sharma-a-d3a20aa2801bf84e"
+    },
+    {
+      "name": "2,3-dimethoxytoluene",
+      "smiles": "COc1cccc(C)c1OC",
+      "aliases": [],
+      "cid": 78215,
+      "molecularFormula": "C9H12O2",
+      "id": "demo-sharma-a-69e5db986c0d99f5"
+    },
+    {
+      "name": "2,3-dimethyl-5-(2-methylbutyl)pyrazine",
+      "smiles": "CCC(C)Cc1cnc(C)c(C)n1",
+      "aliases": [],
+      "cid": 528106,
+      "molecularFormula": "C11H18N2",
+      "id": "demo-sharma-a-de48aa1ae1c7d076"
+    },
+    {
+      "name": "2,4,6-trichloroanisole",
+      "smiles": "COc1c(Cl)cc(Cl)cc1Cl",
+      "aliases": [],
+      "cid": 6884,
+      "molecularFormula": "C7H5Cl3O",
+      "id": "demo-sharma-a-5abe3a74e79df2ef"
+    },
+    {
+      "name": "2,4-di-tert-butylphenol",
+      "smiles": "CC(C)(C)c1ccc(O)c(C(C)(C)C)c1",
+      "aliases": [],
+      "cid": 7311,
+      "molecularFormula": "C14H22O",
+      "id": "demo-sharma-a-4fcb71b890dec3da"
+    },
+    {
+      "name": "2,5-dimethyl-3-(methyldithio)furan",
+      "smiles": "CSSc1cc(C)oc1C",
+      "aliases": [],
+      "cid": 20313888,
+      "molecularFormula": "C7H10OS2",
+      "id": "demo-sharma-a-afc5adf7b517ddd4"
+    },
+    {
+      "name": "2,6-dimethylbenzenethiolate",
+      "smiles": "Cc1cccc(C)c1[S-]",
+      "aliases": [],
+      "cid": 6997373,
+      "molecularFormula": "C8H9S-",
+      "id": "demo-sharma-a-9b90d6e24a7e4752"
+    },
+    {
+      "name": "2,6-dimethylnaphthalene",
+      "smiles": "Cc1ccc2cc(C)ccc2c1",
+      "aliases": [],
+      "cid": 11387,
+      "molecularFormula": "C12H12",
+      "id": "demo-sharma-a-6600419a8b56c794"
+    },
+    {
+      "name": "2,6-dimethylstyrene",
+      "smiles": "C=Cc1c(C)cccc1C",
+      "aliases": [],
+      "cid": 16266,
+      "molecularFormula": "C10H12",
+      "id": "demo-sharma-a-2bc10061d271b651"
+    },
+    {
+      "name": "2-(2-hydroxyethoxy)benzaldehyde",
+      "smiles": "O=Cc1ccccc1OCCO",
+      "aliases": [],
+      "cid": 93989,
+      "molecularFormula": "C9H10O3",
+      "id": "demo-sharma-a-98ec593b0b1d0340"
+    },
+    {
+      "name": "2-(4-methylthiazol-5-yl)ethyl formate",
+      "smiles": "Cc1ncsc1CCOC=O",
+      "aliases": [],
+      "cid": 12833143,
+      "molecularFormula": "C7H9NO2S",
+      "id": "demo-sharma-a-fab848ce920b97ba"
+    },
+    {
+      "name": "2-allyl-3-methylcyclopent-2-en-1-one",
+      "smiles": "C=CCC1=C(C)CCC1=O",
+      "aliases": [],
+      "cid": 642534,
+      "molecularFormula": "C9H12O",
+      "id": "demo-sharma-a-97c7600ef58ea3e4"
+    },
+    {
+      "name": "2-aminoacetophenone",
+      "smiles": "NCC(=O)c1ccccc1",
+      "aliases": [],
+      "cid": 11952,
+      "molecularFormula": "C8H9NO",
+      "id": "demo-sharma-a-6106393bed02c609"
+    },
+    {
+      "name": "2-bromophenol",
+      "smiles": "Oc1ccccc1Br",
+      "aliases": [],
+      "cid": 7244,
+      "molecularFormula": "C6H5BrO",
+      "id": "demo-sharma-a-db29469c12d77fbf"
+    },
+    {
+      "name": "2-chlorophenol",
+      "smiles": "Oc1ccccc1Cl",
+      "aliases": [],
+      "cid": 7245,
+      "molecularFormula": "C6H5ClO",
+      "id": "demo-sharma-a-cb9cc56561229a8c"
+    },
+    {
+      "name": "2-ethyl-5,5-dimethyl-1,3-dioxane",
+      "smiles": "CCC1OCC(C)(C)CO1",
+      "aliases": [],
+      "cid": 69852,
+      "molecularFormula": "C8H16O2",
+      "id": "demo-sharma-a-6ae016b79fe03dd3"
+    },
+    {
+      "name": "2-hydroperoxy-1-oct-1-en-3-yloxyperoxyoctane",
+      "smiles": "C=CC(CCCCC)OOOCC(CCCCCC)OO",
+      "aliases": [],
+      "cid": 90475611,
+      "molecularFormula": "C16H32O5",
+      "id": "demo-sharma-a-0aa327441997cdcb"
+    },
+    {
+      "name": "2-hydroxyacetophenone",
+      "smiles": "O=C(CO)c1ccccc1",
+      "aliases": [],
+      "cid": 68490,
+      "molecularFormula": "C8H8O2",
+      "id": "demo-sharma-a-756c3de655583cef"
+    },
+    {
+      "name": "2-hydroxypropyl 2-methylbutanoate",
+      "smiles": "CCC(C)C(=O)OCC(C)O",
+      "aliases": [],
+      "cid": 23497922,
+      "molecularFormula": "C8H16O3",
+      "id": "demo-sharma-a-3b432baa8f6b9909"
+    },
+    {
+      "name": "2-hydroxypropyl hexanoate",
+      "smiles": "CCCCCC(=O)OCC(C)O",
+      "aliases": [],
+      "cid": 3016085,
+      "molecularFormula": "C9H18O3",
+      "id": "demo-sharma-a-103ca8652dfce74f"
+    },
+    {
+      "name": "2-isopropyl-4,6-dimethyl-1,3,5-dithiazinane",
+      "smiles": "CC1NC(C)SC(C(C)C)S1",
+      "aliases": [],
+      "cid": 529055,
+      "molecularFormula": "C8H17NS2",
+      "id": "demo-sharma-a-2458488519b1d01c"
+    },
+    {
+      "name": "2-isopropyl-6-methoxypyrazine",
+      "smiles": "COc1cncc(C(C)C)n1",
+      "aliases": [],
+      "cid": 106441,
+      "molecularFormula": "C8H12N2O",
+      "id": "demo-sharma-a-4326c3f98d3b126a"
+    },
+    {
+      "name": "2-methoxythiazole",
+      "smiles": "COc1nccs1",
+      "aliases": [],
+      "cid": 575451,
+      "molecularFormula": "C4H5NOS",
+      "id": "demo-sharma-a-8cd43cb3c45dd6a4"
+    },
+    {
+      "name": "2-methyl-2-(4-methylpent-3-enyl)cyclopropanecarbaldehyde",
+      "smiles": "CC(C)=CCCC1(C)CC1C=O",
+      "aliases": [],
+      "cid": 549586,
+      "molecularFormula": "C11H18O",
+      "id": "demo-sharma-a-45c8df7d8ac4c11c"
+    },
+    {
+      "name": "2-methyl-5-prop-1-en-2-ylcyclohexa-2,4-dien-1-ol",
+      "smiles": "C=C(C)C1=CC=C(C)C(O)C1",
+      "aliases": [],
+      "cid": 527142,
+      "molecularFormula": "C10H14O",
+      "id": "demo-sharma-a-6f7652e9b4051252"
+    },
+    {
+      "name": "2-pentyl-2-cyclohexen-1-one",
+      "smiles": "CCCCCC1=CCCCC1=O",
+      "aliases": [],
+      "cid": 12454225,
+      "molecularFormula": "C11H18O",
+      "id": "demo-sharma-a-7fa708982921ce37"
+    },
+    {
+      "name": "2-tert-butyl-4-methoxyphenol",
+      "smiles": "COc1ccc(O)c(C(C)(C)C)c1",
+      "aliases": [],
+      "cid": 8456,
+      "molecularFormula": "C11H16O2",
+      "id": "demo-sharma-a-673842a10cc4f30d"
+    },
+    {
+      "name": "224031-70-3",
+      "smiles": "C=CCCC(=O)C1=CCCC2(CCCC2)C1",
+      "aliases": [],
+      "cid": 15405344,
+      "molecularFormula": "C15H22O",
+      "id": "demo-sharma-a-ab11b92a373c4a9a"
+    },
+    {
+      "name": "28060-90-4",
+      "smiles": "CCCCCCCCC=CCCCCCCCC(=O)OCC(COC(C)=O)OC(C)=O",
+      "aliases": [],
+      "cid": 108335,
+      "molecularFormula": "C25H44O6",
+      "id": "demo-sharma-a-c00a72c42ba4f675"
+    },
+    {
+      "name": "29350-73-0",
+      "smiles": "CC1=CCC(C(C)C)C2CC(C)CCC12",
+      "aliases": [],
+      "cid": 14619934,
+      "molecularFormula": "C15H26",
+      "id": "demo-sharma-a-401bafa6ba3ae7f0"
+    },
+    {
+      "name": "2h-pyran",
+      "smiles": "C1=CCOC=C1",
+      "aliases": [],
+      "cid": 186148,
+      "molecularFormula": "C5H6O",
+      "id": "demo-sharma-a-5d89f08df6f9c46f"
+    },
+    {
+      "name": "3,3-dimethylbicyclo[2.2.1]heptan-2-one",
+      "smiles": "CC1(C)C(=O)C2CCC1C2",
+      "aliases": [],
+      "cid": 93073,
+      "molecularFormula": "C9H14O",
+      "id": "demo-sharma-a-a9ab7ae97a8131d9"
+    },
+    {
+      "name": "3-cyclohexene-1-methanol, 3,5-dimethyl-",
+      "smiles": "CC1=CC(C)CC(CO)C1",
+      "aliases": [],
+      "cid": 106742,
+      "molecularFormula": "C9H16O",
+      "id": "demo-sharma-a-7a694a9750407b1e"
+    },
+    {
+      "name": "3-ethoxy-1-propanol",
+      "smiles": "CCOCCCO",
+      "aliases": [],
+      "cid": 8109,
+      "molecularFormula": "C5H12O2",
+      "id": "demo-sharma-a-1f34a25ff8acec09"
+    },
+    {
+      "name": "3-furaldehyde",
+      "smiles": "O=Cc1ccoc1",
+      "aliases": [],
+      "cid": 10351,
+      "molecularFormula": "C5H4O2",
+      "id": "demo-sharma-a-64afd336e7d2e1c6"
+    },
+    {
+      "name": "3-isopropenyl-6-oxoheptanoic acid",
+      "smiles": "C=C(C)C(CCC(C)=O)CC(=O)O",
+      "aliases": [],
+      "cid": 4488713,
+      "molecularFormula": "C10H16O3",
+      "id": "demo-sharma-a-96a7db9b0e3d01b0"
+    },
+    {
+      "name": "3-methyl-1,2,4-trithiane",
+      "smiles": "CC1SCCSS1",
+      "aliases": [],
+      "cid": 65290,
+      "molecularFormula": "C4H8S3",
+      "id": "demo-sharma-a-6c88f3e65fdb2b2a"
+    },
+    {
+      "name": "342405-34-9",
+      "smiles": "CN1CCN(c2ccc(CO)cc2)CC1",
+      "aliases": [],
+      "cid": 2776492,
+      "molecularFormula": "C12H18N2O",
+      "id": "demo-sharma-a-ceeba5e80e8cc287"
+    },
+    {
+      "name": "38325-25-6",
+      "smiles": "CC1OCCC12SC1CCOC1(C)S2",
+      "aliases": [],
+      "cid": 61979,
+      "molecularFormula": "C10H16O2S2",
+      "id": "demo-sharma-a-efb82aaa9fde5391"
+    },
+    {
+      "name": "4,7-dimethyl-3,4,4a,5,6,7,8,8a-octahydroisochromen-1-one",
+      "smiles": "CC1CCC2C(C)COC(=O)C2C1",
+      "aliases": [],
+      "cid": 14214239,
+      "molecularFormula": "C11H18O2",
+      "id": "demo-sharma-a-97befa2be7508b85"
+    },
+    {
+      "name": "4-acetyl-1-methyl-1-cyclohexene",
+      "smiles": "CC(=O)C1CC=C(C)CC1",
+      "aliases": [],
+      "cid": 93019,
+      "molecularFormula": "C9H14O",
+      "id": "demo-sharma-a-ec1fca62d57988e8"
+    },
+    {
+      "name": "4-acetylpyridine",
+      "smiles": "CC(=O)c1ccncc1",
+      "aliases": [],
+      "cid": 14282,
+      "molecularFormula": "C7H7NO",
+      "id": "demo-sharma-a-589618543ac17c65"
+    },
+    {
+      "name": "4-ethyl-6-hepten-3-one",
+      "smiles": "C=CCC(CC)C(=O)CC",
+      "aliases": [],
+      "cid": 15273629,
+      "molecularFormula": "C9H16O",
+      "id": "demo-sharma-a-f61d17c78fe2f98a"
+    },
+    {
+      "name": "4-ethylheptanoic acid",
+      "smiles": "CCCC(CC)CCC(=O)O",
+      "aliases": [],
+      "cid": 21434157,
+      "molecularFormula": "C9H18O2",
+      "id": "demo-sharma-a-8522e4b50158dc26"
+    },
+    {
+      "name": "4-methyl-2-(3-methylbuta-1,3-dienyl)oxolane",
+      "smiles": "C=C(C)C=CC1CC(C)CO1",
+      "aliases": [],
+      "cid": 86247097,
+      "molecularFormula": "C10H16O",
+      "id": "demo-sharma-a-57cf12e3469ce411"
+    },
+    {
+      "name": "4-nonylphenol",
+      "smiles": "CCCCCCCCCc1ccc(O)cc1",
+      "aliases": [],
+      "cid": 1752,
+      "molecularFormula": "C15H24O",
+      "id": "demo-sharma-a-3d332ddbbb030561"
+    },
+    {
+      "name": "476332-65-7",
+      "smiles": "CC1C(C)(C)C2CCC3CC(C)(C)OC3C2C1(C)C",
+      "aliases": [],
+      "cid": 92030006,
+      "molecularFormula": "C18H32O",
+      "id": "demo-sharma-a-d43ef52ceac9884b"
+    },
+    {
+      "name": "5,9-dimethyltricyclo[5.2.1.02,6]dec-4-en-8-ol",
+      "smiles": "CC1=CCC2C3CC(C(O)C3C)C12",
+      "aliases": [],
+      "cid": 76218806,
+      "molecularFormula": "C12H18O",
+      "id": "demo-sharma-a-1844faf86cf91524"
+    },
+    {
+      "name": "5-(methylsulfanyl)pentanenitrile",
+      "smiles": "CSCCCCC#N",
+      "aliases": [],
+      "cid": 93320,
+      "molecularFormula": "C6H11NS",
+      "id": "demo-sharma-a-39bfe1db0cdbf52f"
+    },
+    {
+      "name": "5-(pentafluorobenzoylamino)fluorescein",
+      "smiles": "O=C(Nc1ccc2c(c1)C(O)OC21c2ccc(O)cc2Oc2cc(O)ccc21)c1c(F)c(F)c(F)c(F)c1F",
+      "aliases": [],
+      "cid": 5311282,
+      "molecularFormula": "C27H14F5NO6",
+      "id": "demo-sharma-a-1768d05f40b6ea57"
+    },
+    {
+      "name": "5-oxododecanoic acid",
+      "smiles": "CCCCCCCC(=O)CCCC(=O)O",
+      "aliases": [],
+      "cid": 3250790,
+      "molecularFormula": "C12H22O3",
+      "id": "demo-sharma-a-093b8148c6b3dd47"
+    },
+    {
+      "name": "5328-37-0",
+      "smiles": "O=C[C@H](O)[C@@H](O)[C@@H](O)CO",
+      "aliases": [],
+      "cid": 5460291,
+      "molecularFormula": "C5H10O5",
+      "id": "demo-sharma-a-3069b1c86dc02172"
+    },
+    {
+      "name": "61295-41-8",
+      "smiles": "CCCC(=O)C(CC)Sc1ccoc1C",
+      "aliases": [],
+      "cid": 43598,
+      "molecularFormula": "C12H18O2S",
+      "id": "demo-sharma-a-18db0edd199a42af"
+    },
+    {
+      "name": "65505-16-0",
+      "smiles": "Cc1cc(SC(=O)c2ccoc2)c(C)o1",
+      "aliases": [],
+      "cid": 53230316,
+      "molecularFormula": "C11H10O3S",
+      "id": "demo-sharma-a-0c850d7698352fb0"
+    },
+    {
+      "name": "72258-83-4",
+      "smiles": "CC(C)(C)C1CCC2(CCC(=O)O2)CC1",
+      "aliases": [],
+      "cid": 5260295,
+      "molecularFormula": "C13H22O2",
+      "id": "demo-sharma-a-c6c0fa6b8390de47"
+    },
+    {
+      "name": "787-70-2",
+      "smiles": "O=C(O)c1ccc(-c2ccc(C(=O)O)cc2)cc1",
+      "aliases": [],
+      "cid": 13084,
+      "molecularFormula": "C14H10O4",
+      "id": "demo-sharma-a-a8a876468c149611"
+    },
+    {
+      "name": "78987-46-9",
+      "smiles": "CCC(=O)c1ccc(N2CCOCC2)cc1",
+      "aliases": [],
+      "cid": 268475,
+      "molecularFormula": "C13H17NO2",
+      "id": "demo-sharma-a-54a9e6ee24437eaf"
+    },
+    {
+      "name": "8,11,14-heptadecatrienal",
+      "smiles": "CCC=CCC=CCC=CCCCCCCC=O",
+      "aliases": [],
+      "cid": 71336211,
+      "molecularFormula": "C17H28O",
+      "id": "demo-sharma-a-6fa8babd6d9eeb4e"
+    },
+    {
+      "name": "8,9-epoxy-p-menth-1-ene",
+      "smiles": "CC1=CCC(C2(C)CO2)CC1",
+      "aliases": [],
+      "cid": 119634,
+      "molecularFormula": "C10H16O",
+      "id": "demo-sharma-a-09d063d41d8f7fdc"
+    },
+    {
+      "name": "85213-22-5",
+      "smiles": "CC(=O)C1=NCCC1",
+      "aliases": [],
+      "cid": 522834,
+      "molecularFormula": "C6H9NO",
+      "id": "demo-sharma-a-3a2f0ee7a36fe2f4"
+    },
+    {
+      "name": "85392-05-8",
+      "smiles": "CCCC/C=C/CCCC(=O)OC(CCCC)CCCCC(=O)O",
+      "aliases": [],
+      "cid": 6441973,
+      "molecularFormula": "C20H36O4",
+      "id": "demo-sharma-a-2fa07380de0a24f7"
+    },
+    {
+      "name": "87641-23-4",
+      "smiles": "CC(=O)C1CCC2=C(C1)C(C)CC2(C)C",
+      "aliases": [],
+      "cid": 21156150,
+      "molecularFormula": "C14H22O",
+      "id": "demo-sharma-a-640b55710d487a20"
+    },
+    {
+      "name": "93904-56-4",
+      "smiles": "CC1=CC2C(C=O)CC1CC2C(C)C",
+      "aliases": [],
+      "cid": 44149601,
+      "molecularFormula": "C13H20O",
+      "id": "demo-sharma-a-45171d6638eb2f6b"
+    },
+    {
+      "name": "94268-57-2",
+      "smiles": "C=C(C)C1CCC(C)=C(OO)C1",
+      "aliases": [],
+      "cid": 71430727,
+      "molecularFormula": "C10H16O2",
+      "id": "demo-sharma-a-fc9c316bfbc5d7b2"
+    },
+    {
+      "name": "abietic acid",
+      "smiles": "CC(C)C1=CC2=CC[C@@H]3[C@](C)(CCC[C@@]3(C)C(=O)O)[C@H]2CC1",
+      "aliases": [],
+      "cid": 10569,
+      "molecularFormula": "C20H30O2",
+      "id": "demo-sharma-a-236347ba4b33ba22"
+    },
+    {
+      "name": "acetamide",
+      "smiles": "CC(N)=O",
+      "aliases": [],
+      "cid": 178,
+      "molecularFormula": "C2H5NO",
+      "id": "demo-sharma-a-a73c29e3e916dacc"
+    },
+    {
+      "name": "allicin",
+      "smiles": "C=CCSS(=O)CC=C",
+      "aliases": [],
+      "cid": 65036,
+      "molecularFormula": "C6H10OS2",
+      "id": "demo-sharma-a-475e45d80ed49d8b"
+    },
+    {
+      "name": "allylbenzene",
+      "smiles": "C=CCc1ccccc1",
+      "aliases": [],
+      "cid": 9309,
+      "molecularFormula": "C9H10",
+      "id": "demo-sharma-a-423f795f2f19c434"
+    },
+    {
+      "name": "benzene",
+      "smiles": "c1ccccc1",
+      "aliases": [],
+      "cid": 241,
+      "molecularFormula": "C6H6",
+      "id": "demo-sharma-a-13cad05ca8f49c50"
+    },
+    {
+      "name": "beta-alanine",
+      "smiles": "NCCC(=O)O",
+      "aliases": [],
+      "cid": 239,
+      "molecularFormula": "C3H7NO2",
+      "id": "demo-sharma-a-ebfc15aa53f03823"
+    },
+    {
+      "name": "beta-carene",
+      "smiles": "C=C1CCC2C(C1)C2(C)C",
+      "aliases": [],
+      "cid": 11129,
+      "molecularFormula": "C10H16",
+      "id": "demo-sharma-a-388c263a266c6271"
+    },
+    {
+      "name": "betaine",
+      "smiles": "C[N+](C)(C)CC(=O)[O-]",
+      "aliases": [],
+      "cid": 247,
+      "molecularFormula": "C5H11NO2",
+      "id": "demo-sharma-a-cdf9a85ca5915222"
+    },
+    {
+      "name": "cadin-1,3,5-trien-5-ol",
+      "smiles": "Cc1ccc2c(c1O)C(C(C)C)CCC2C",
+      "aliases": [],
+      "cid": 600417,
+      "molecularFormula": "C15H22O",
+      "id": "demo-sharma-a-f0040b4eed6a4f38"
+    },
+    {
+      "name": "carotol",
+      "smiles": "CC1=CC[C@@]2(C)CC[C@H](C(C)C)[C@@]2(O)CC1",
+      "aliases": [],
+      "cid": 442347,
+      "molecularFormula": "C15H26O",
+      "id": "demo-sharma-a-3ec38a6522581083"
+    },
+    {
+      "name": "coumalic acid",
+      "smiles": "O=C(O)c1ccc(=O)oc1",
+      "aliases": [],
+      "cid": 68141,
+      "molecularFormula": "C6H4O4",
+      "id": "demo-sharma-a-830a5fbc1ae93a89"
+    },
+    {
+      "name": "cycloeudesmol",
+      "smiles": "C[C@H]1CCC[C@]2(C)CC[C@@]3(C(C)(C)O)C[C@@]123",
+      "aliases": [],
+      "cid": 442362,
+      "molecularFormula": "C15H26O",
+      "id": "demo-sharma-a-fd19d516fff62399"
+    },
+    {
+      "name": "d-glucurono-3,6-lactone",
+      "smiles": "O=C[C@H](O)[C@H]1OC(=O)[C@@H](O)[C@H]1O",
+      "aliases": [],
+      "cid": 92283,
+      "molecularFormula": "C6H8O6",
+      "id": "demo-sharma-a-39604edfc1722e0e"
+    },
+    {
+      "name": "d-sorbitol",
+      "smiles": "OC[C@@H](O)[C@@H](O)[C@H](O)[C@@H](O)CO",
+      "aliases": [],
+      "cid": 5780,
+      "molecularFormula": "C6H14O6",
+      "id": "demo-sharma-a-5b40d4990159ff36"
+    },
+    {
+      "name": "diethyl 2-hydroxypentanedioate",
+      "smiles": "CCOC(=O)CCC(O)C(=O)OCC",
+      "aliases": [],
+      "cid": 13270883,
+      "molecularFormula": "C9H16O5",
+      "id": "demo-sharma-a-c49040dd3721bb4c"
+    },
+    {
+      "name": "dimethyl glutarate",
+      "smiles": "COC(=O)CCCC(=O)OC",
+      "aliases": [],
+      "cid": 14242,
+      "molecularFormula": "C7H12O4",
+      "id": "demo-sharma-a-a4199e3d1264f86a"
+    },
+    {
+      "name": "dimethylamine",
+      "smiles": "CNC",
+      "aliases": [],
+      "cid": 674,
+      "molecularFormula": "C2H7N",
+      "id": "demo-sharma-a-047aaa859de4a39a"
+    },
+    {
+      "name": "dl-tartaric acid",
+      "smiles": "O=C(O)C(O)C(O)C(=O)O",
+      "aliases": [],
+      "cid": 875,
+      "molecularFormula": "C4H6O6",
+      "id": "demo-sharma-a-478ff1ac18229974"
+    },
+    {
+      "name": "dl-xylose",
+      "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)CO",
+      "aliases": [],
+      "cid": 644160,
+      "molecularFormula": "C5H10O5",
+      "id": "demo-sharma-a-779105a21425a911"
+    },
+    {
+      "name": "dtxsid70860052",
+      "smiles": "CCCCCCCCCCCC(=O)OCC(O)C1OCC(OCCO)C1OCCO",
+      "aliases": [],
+      "cid": 74000387,
+      "molecularFormula": "C22H42O8",
+      "id": "demo-sharma-a-67cb23ef6c9d9356"
+    },
+    {
+      "name": "dtxsid70910208",
+      "smiles": "C=C(C)OC(=O)CCC(C)=O",
+      "aliases": [],
+      "cid": 53426765,
+      "molecularFormula": "C8H12O3",
+      "id": "demo-sharma-a-52fc0ab51de04a21"
+    },
+    {
+      "name": "epoxy-2-decenal",
+      "smiles": "CCCCCCCC1=C(C=O)O1",
+      "aliases": [],
+      "cid": 87090104,
+      "molecularFormula": "C10H16O2",
+      "id": "demo-sharma-a-1655c4a67934161e"
+    },
+    {
+      "name": "ethyl 2,5-dimethyl-3-oxo-4(2h)-furyl carbonate",
+      "smiles": "CCOC(=O)OC1=C(C)OC(C)C1=O",
+      "aliases": [],
+      "cid": 14297379,
+      "molecularFormula": "C9H12O5",
+      "id": "demo-sharma-a-1558ae024bb2bbfa"
+    },
+    {
+      "name": "ethyl 2-[(2-chloro-4-nitrobenzoyl)amino]benzoate",
+      "smiles": "CCOC(=O)c1ccccc1NC(=O)c1ccc([N+](=O)[O-])cc1Cl",
+      "aliases": [],
+      "cid": 710881,
+      "molecularFormula": "C16H13ClN2O5",
+      "id": "demo-sharma-a-1b1fdd69c69e7440"
+    },
+    {
+      "name": "ethyl 2-hydroxyhexanoate",
+      "smiles": "CCCCC(O)C(=O)OCC",
+      "aliases": [],
+      "cid": 103589,
+      "molecularFormula": "C8H16O3",
+      "id": "demo-sharma-a-8614dfdc450fdfcf"
+    },
+    {
+      "name": "ethyl 4-(methylthio)butyrate",
+      "smiles": "CCOC(=O)CCCSC",
+      "aliases": [],
+      "cid": 5463935,
+      "molecularFormula": "C7H14O2S",
+      "id": "demo-sharma-a-6243b04cbda0b0eb"
+    },
+    {
+      "name": "ethyl 4-hydroxybutanoate",
+      "smiles": "CCOC(=O)CCCO",
+      "aliases": [],
+      "cid": 357772,
+      "molecularFormula": "C6H12O3",
+      "id": "demo-sharma-a-a45449f32c10cd90"
+    },
+    {
+      "name": "ethyl 5-hydroxydecanoate",
+      "smiles": "CCCCCC(O)CCCC(=O)OCC",
+      "aliases": [],
+      "cid": 13580494,
+      "molecularFormula": "C12H24O3",
+      "id": "demo-sharma-a-91cfc51c28adda01"
+    },
+    {
+      "name": "ethyl 5-oxooxolane-2-carboxylate",
+      "smiles": "CCOC(=O)C1CCC(=O)O1",
+      "aliases": [],
+      "cid": 305551,
+      "molecularFormula": "C7H10O4",
+      "id": "demo-sharma-a-05b3807dac9018d9"
+    },
+    {
+      "name": "ethyl maltol isobutyrate",
+      "smiles": "CCc1occc(=O)c1OC(=O)C(C)C",
+      "aliases": [],
+      "cid": 71587819,
+      "molecularFormula": "C11H14O4",
+      "id": "demo-sharma-a-139b85b9771c6ea5"
+    },
+    {
+      "name": "ethyl vanillin beta-d-glucopyranoside",
+      "smiles": "CCOc1cc(C=O)ccc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+      "aliases": [],
+      "cid": 11163251,
+      "molecularFormula": "C15H20O8",
+      "id": "demo-sharma-a-e9e9a329f01887bc"
+    },
+    {
+      "name": "ethyl vanillin isobutyrate",
+      "smiles": "CCOc1cc(C=O)ccc1OC(=O)C(C)C",
+      "aliases": [],
+      "cid": 673160,
+      "molecularFormula": "C13H16O4",
+      "id": "demo-sharma-a-30f4189cd0d203d4"
+    },
+    {
+      "name": "eugenyl glucoside",
+      "smiles": "C=CCc1ccc(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(OC)c1",
+      "aliases": [],
+      "cid": 3084296,
+      "molecularFormula": "C16H22O7",
+      "id": "demo-sharma-a-b765bfbb7665f7ed"
+    },
+    {
+      "name": "galactoarabinan",
+      "smiles": "COC1C(O)COC(OCC2OC(OC3C(O)C(C)OC(CO)C3O)C(O)C(OC)C2O)C1O",
+      "aliases": [],
+      "cid": 24847856,
+      "molecularFormula": "C20H36O14",
+      "id": "demo-sharma-a-960bf9398b28bb59"
+    },
+    {
+      "name": "guaiacol butyrate",
+      "smiles": "CCCC(=O)Oc1ccccc1OC",
+      "aliases": [],
+      "cid": 77756,
+      "molecularFormula": "C11H14O3",
+      "id": "demo-sharma-a-1b70530f4c2a8e49"
+    },
+    {
+      "name": "hept-5-enoic acid",
+      "smiles": "CC=CCCCC(=O)O",
+      "aliases": [],
+      "cid": 44134911,
+      "molecularFormula": "C7H12O2",
+      "id": "demo-sharma-a-f1e4f1043a67cd92"
+    },
+    {
+      "name": "hexane",
+      "smiles": "CCCCCC",
+      "aliases": [],
+      "cid": 8058,
+      "molecularFormula": "C6H14",
+      "id": "demo-sharma-a-ea844d76d3339573"
+    },
+    {
+      "name": "hexyl thiocyanate",
+      "smiles": "CCCCCCSC#N",
+      "aliases": [],
+      "cid": 81257,
+      "molecularFormula": "C7H13NS",
+      "id": "demo-sharma-a-ee6785cb9fd3cb66"
+    },
+    {
+      "name": "indan",
+      "smiles": "c1ccc2c(c1)CCC2",
+      "aliases": [],
+      "cid": 10326,
+      "molecularFormula": "C9H10",
+      "id": "demo-sharma-a-67b8126d52a60ce8"
+    },
+    {
+      "name": "iodomethane",
+      "smiles": "CI",
+      "aliases": [],
+      "cid": 6328,
+      "molecularFormula": "CH3I",
+      "id": "demo-sharma-a-fe8ee15bb86d27a7"
+    },
+    {
+      "name": "isopropyl tiglate",
+      "smiles": "C/C=C(\\C)C(=O)OC(C)C",
+      "aliases": [],
+      "cid": 5367745,
+      "molecularFormula": "C8H14O2",
+      "id": "demo-sharma-a-db00452682f5068f"
+    },
+    {
+      "name": "l-alanine",
+      "smiles": "C[C@H](N)C(=O)O",
+      "aliases": [],
+      "cid": 5950,
+      "molecularFormula": "C3H7NO2",
+      "id": "demo-sharma-a-1b54ea3eb118efe4"
+    },
+    {
+      "name": "l-cysteine",
+      "smiles": "N[C@@H](CS)C(=O)O",
+      "aliases": [],
+      "cid": 5862,
+      "molecularFormula": "C3H7NO2S",
+      "id": "demo-sharma-a-f1ee6155c5b86940"
+    },
+    {
+      "name": "l-glutamic acid",
+      "smiles": "N[C@@H](CCC(=O)O)C(=O)O",
+      "aliases": [],
+      "cid": 33032,
+      "molecularFormula": "C5H9NO4",
+      "id": "demo-sharma-a-01412bfed62d8d70"
+    },
+    {
+      "name": "l-histidine",
+      "smiles": "N[C@@H](Cc1cnc[nH]1)C(=O)O",
+      "aliases": [],
+      "cid": 6274,
+      "molecularFormula": "C6H9N3O2",
+      "id": "demo-sharma-a-09c4fb6d4c120c9d"
+    },
+    {
+      "name": "limonene dioxide",
+      "smiles": "CC1(C2CCC3(C)OC3C2)CO1",
+      "aliases": [],
+      "cid": 232703,
+      "molecularFormula": "C10H16O2",
+      "id": "demo-sharma-a-6282e362398cc0af"
+    },
+    {
+      "name": "menglytat",
+      "smiles": "CCOCC(=O)OC1CC(C)CCC1C(C)C",
+      "aliases": [],
+      "cid": 10444425,
+      "molecularFormula": "C14H26O3",
+      "id": "demo-sharma-a-7ef239cfbf77d60d"
+    },
+    {
+      "name": "menthalactone, >=99%",
+      "smiles": "CC1CC=C2C(C1)OC(=O)C2C",
+      "aliases": [],
+      "cid": 59824267,
+      "molecularFormula": "C10H14O2",
+      "id": "demo-sharma-a-5a86b95536580304"
+    },
+    {
+      "name": "menthyl pyrrolidone carboxylate",
+      "smiles": "CC1CCC(C(C)C)C(OC(=O)N2CCCC2=O)C1",
+      "aliases": [],
+      "cid": 22044534,
+      "molecularFormula": "C15H25NO3",
+      "id": "demo-sharma-a-033166de7f720493"
+    },
+    {
+      "name": "methyl 2-butyl-2-ethylhexanoate",
+      "smiles": "CCCCC(CC)(CCCC)C(=O)OC",
+      "aliases": [],
+      "cid": 53424394,
+      "molecularFormula": "C13H26O2",
+      "id": "demo-sharma-a-c21da894314e1709"
+    },
+    {
+      "name": "n-(2-hydroxyethyl)lactamide",
+      "smiles": "CC(O)C(=O)NCCO",
+      "aliases": [],
+      "cid": 95457,
+      "molecularFormula": "C5H11NO3",
+      "id": "demo-sharma-a-e2f096adfebab0fb"
+    },
+    {
+      "name": "n-acetyl-2,3-dihydro-1h-pyrrole",
+      "smiles": "CC(=O)N1C=CCC1",
+      "aliases": [],
+      "cid": 10909522,
+      "molecularFormula": "C6H9NO",
+      "id": "demo-sharma-a-80ccf19e56b4c169"
+    },
+    {
+      "name": "n-lactoyl ethanolamine phosphate",
+      "smiles": "CC(O)C(=O)NCCOP(=O)(O)O",
+      "aliases": [],
+      "cid": 11550267,
+      "molecularFormula": "C5H12NO6P",
+      "id": "demo-sharma-a-f4680202542c123c"
+    },
+    {
+      "name": "narciclasine",
+      "smiles": "O=C1N[C@@H]2C(=C[C@H](O)[C@@H](O)[C@H]2O)c2cc3c(c(O)c21)OCO3",
+      "aliases": [],
+      "cid": 72376,
+      "molecularFormula": "C14H13NO7",
+      "id": "demo-sharma-a-6567a007629150a6"
+    },
+    {
+      "name": "neohesperidin dihydrochalcone",
+      "smiles": "COc1ccc(CCC(=O)c2c(O)cc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O[C@@H]3O[C@@H](C)[C@H](O)[C@@H](O)[C@H]3O)cc2O)cc1O",
+      "aliases": [],
+      "cid": 30231,
+      "molecularFormula": "C28H36O15",
+      "id": "demo-sharma-a-a7e2c680155bfdee"
+    },
+    {
+      "name": "nonivamide",
+      "smiles": "CCCCCCCCC(=O)NCc1ccc(O)c(OC)c1",
+      "aliases": [],
+      "cid": 2998,
+      "molecularFormula": "C17H27NO3",
+      "id": "demo-sharma-a-053accecde5f2d9a"
+    },
+    {
+      "name": "nsc632538",
+      "smiles": "Cc1ccccc1C(=O)N1CCN(C(=O)c2ccccc2C)CC1",
+      "aliases": [],
+      "cid": 365210,
+      "molecularFormula": "C20H22N2O2",
+      "id": "demo-sharma-a-8c6a3777d8b3267f"
+    },
+    {
+      "name": "p-menth-1-en-8-yl benzoate",
+      "smiles": "CC1=CCC(C(C)(C)OC(=O)c2ccccc2)CC1",
+      "aliases": [],
+      "cid": 44154170,
+      "molecularFormula": "C17H22O2",
+      "id": "demo-sharma-a-7484cf2577b971f1"
+    },
+    {
+      "name": "pentane-1,5-diamine",
+      "smiles": "NCCCCCN",
+      "aliases": [],
+      "cid": 273,
+      "molecularFormula": "C5H14N2",
+      "id": "demo-sharma-a-686b1f1d37e58ee9"
+    },
+    {
+      "name": "phenethylamine",
+      "smiles": "NCCc1ccccc1",
+      "aliases": [],
+      "cid": 1001,
+      "molecularFormula": "C8H11N",
+      "id": "demo-sharma-a-20724eb6252b3be6"
+    },
+    {
+      "name": "phenylacetate",
+      "smiles": "O=C([O-])Cc1ccccc1",
+      "aliases": [],
+      "cid": 4409936,
+      "molecularFormula": "C8H7O2-",
+      "id": "demo-sharma-a-aafe46860079d3b6"
+    },
+    {
+      "name": "pinenol",
+      "smiles": "CC1=CCC2CC1(O)C2(C)C",
+      "aliases": [],
+      "cid": 86064872,
+      "molecularFormula": "C10H16O",
+      "id": "demo-sharma-a-2da8b80df8531017"
+    },
+    {
+      "name": "piperazine",
+      "smiles": "C1CNCCN1",
+      "aliases": [],
+      "cid": 4837,
+      "molecularFormula": "C4H10N2",
+      "id": "demo-sharma-a-dcbee0ce71a0a74f"
+    },
+    {
+      "name": "propylene glycol",
+      "smiles": "CC(O)CO",
+      "aliases": [],
+      "cid": 1030,
+      "molecularFormula": "C3H8O2",
+      "id": "demo-sharma-a-bb36e186d83e4160"
+    },
+    {
+      "name": "propylene glycol monostearate",
+      "smiles": "CCCCCCCCCCCCCCCCCC(=O)OCC(C)O",
+      "aliases": [],
+      "cid": 14878,
+      "molecularFormula": "C21H42O3",
+      "id": "demo-sharma-a-4e0e78688c46e18d"
+    },
+    {
+      "name": "schembl8744937",
+      "smiles": "CCCCCC(=S)OCC",
+      "aliases": [],
+      "cid": 57376045,
+      "molecularFormula": "C8H16OS",
+      "id": "demo-sharma-a-f00a092301c8b539"
+    },
+    {
+      "name": "sedanolide",
+      "smiles": "CCCCC1OC(=O)C2=CCCCC21",
+      "aliases": [],
+      "cid": 5018391,
+      "molecularFormula": "C12H18O2",
+      "id": "demo-sharma-a-717bb7dac8bd9bfc"
+    },
+    {
+      "name": "succinic acid",
+      "smiles": "O=C(O)CCC(=O)O",
+      "aliases": [],
+      "cid": 1110,
+      "molecularFormula": "C4H6O4",
+      "id": "demo-sharma-a-6fa84788ab22bbb5"
+    },
+    {
+      "name": "trans-4,5-epoxy-(e)-oct-2-enal",
+      "smiles": "CCC[C@H]1O[C@@H]1/C=C/C=O",
+      "aliases": [],
+      "cid": 6429299,
+      "molecularFormula": "C8H12O2",
+      "id": "demo-sharma-a-3eb657dde9ff3e36"
+    },
+    {
+      "name": "trans-anol",
+      "smiles": "C/C=C/c1ccc(O)cc1",
+      "aliases": [],
+      "cid": 5474441,
+      "molecularFormula": "C9H10O",
+      "id": "demo-sharma-a-c16d602cc2be600f"
+    },
+    {
+      "name": "trimethylamine n-oxide",
+      "smiles": "C[N+](C)(C)[O-]",
+      "aliases": [],
+      "cid": 1145,
+      "molecularFormula": "C3H9NO",
+      "id": "demo-sharma-a-4db759a0012ac932"
+    },
+    {
+      "name": "yuzunone",
+      "smiles": "C=C/C=C/C=C\\CCC(=O)CC",
+      "aliases": [],
+      "cid": 87475018,
+      "molecularFormula": "C11H16O",
+      "id": "demo-sharma-a-e5acfb3526e906ac"
+    },
+    {
+      "name": "zingiberenol",
+      "smiles": "CC(C)=CCCC(C)C1C=CC(C)(O)CC1",
+      "aliases": [],
+      "cid": 13213649,
+      "molecularFormula": "C15H26O",
+      "id": "demo-sharma-a-6376878846a995e5"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Panduan_Sidang_Lengkap.pdf",
+    "pages": 48,
+    "questions": 60,
+    "sha256": "c8143fb2cf7f410b120004dffaae4f30de804692ae5e6f2ac48eab4bd08b91b4"
+  },
+  {
+    "file": "Simulasi_Penguji_1.pdf",
+    "pages": 19,
+    "questions": 30,
+    "sha256": "42b351f0041887073aa72cb1b2ff23272c5439a2ae694654f171ea978ccd8cd5"
+  },
+  {
+    "file": "Simulasi_Penguji_2.pdf",
+    "pages": 19,
+    "questions": 30,
+    "sha256": "6f4b7dfa182b38b503c4408227815d2966341e7afb5f2a7cffa8c2a8f0f17b74"
+  }
+]

@@ -1,6 +1,6 @@
 # Referensi dan arsip
 
-Belajar utama tetap dari [PDF](../PANDUAN_BELAJAR_DARI_NOL.pdf). Folder ini dibuka saat kamu membutuhkan sumber tambahan atau menelusuri sejarah dokumen.
+Belajar utama tetap dari [PDF](../PANDUAN_BELAJAR_DARI_NOL_REVISI_SIDANG.pdf). Folder ini dibuka saat kamu membutuhkan sumber tambahan atau menelusuri sejarah dokumen.
 
 | Isi | Status dan kegunaan |
 |---|---|

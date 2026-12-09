@@ -1,0 +1,988 @@
+{
+  "scope": "Read-only reconstruction of saved evidence; no fitting or tuning",
+  "candidates": [
+    {
+      "key": "xgb_A",
+      "auprc": 0.24904336857499654,
+      "auroc": 0.8092324041736538,
+      "accuracy": 0.9354081639675974,
+      "specificity": 0.9484943706075754,
+      "precision": 0.22832404373841908,
+      "recall": 0.38592147347284406,
+      "macro_f1_0_5": 0.27489921335700046,
+      "cv_ap_mean": 0.2495892514804475,
+      "cv_ap_sd": 0.0024409426027270616,
+      "per_seed": {
+        "7": 0.2529356551702866,
+        "21": 0.2477582572823733,
+        "42": 0.248887133444012,
+        "84": 0.2512390777946225,
+        "100": 0.24712613371094289
+      },
+      "confusion": {
+        "tp": 3012,
+        "tn": 132900,
+        "fp": 6726,
+        "fn": 2659
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "xgb_B",
+      "auprc": 0.2881245127414022,
+      "auroc": 0.8226356254890262,
+      "accuracy": 0.9459107896240114,
+      "specificity": 0.9602845019212957,
+      "precision": 0.2847628607141487,
+      "recall": 0.37044971154911,
+      "macro_f1_0_5": 0.3118348171340479,
+      "cv_ap_mean": 0.2774121584989916,
+      "cv_ap_sd": 0.0014254681030851446,
+      "per_seed": {
+        "7": 0.27968799785396115,
+        "21": 0.27782471772107464,
+        "42": 0.2760388817047561,
+        "84": 0.27663728272171384,
+        "100": 0.27687191249345233
+      },
+      "confusion": {
+        "tp": 2922,
+        "tn": 134516,
+        "fp": 5110,
+        "fn": 2749
+      },
+      "max_metric_difference": 5.551115123125783e-17
+    },
+    {
+      "key": "xgb_C",
+      "auprc": 0.2730290036072596,
+      "auroc": 0.8250342034564736,
+      "accuracy": 0.9204112954844216,
+      "specificity": 0.9304005019557173,
+      "precision": 0.197872998221746,
+      "recall": 0.4866152837287541,
+      "macro_f1_0_5": 0.27036936535551914,
+      "cv_ap_mean": 0.26704928912680964,
+      "cv_ap_sd": 0.0014628795250571267,
+      "per_seed": {
+        "7": 0.26798373766356137,
+        "21": 0.26877907687056485,
+        "42": 0.2673518801626136,
+        "84": 0.26524798176339326,
+        "100": 0.2658837691739151
+      },
+      "confusion": {
+        "tp": 3364,
+        "tn": 130369,
+        "fp": 9257,
+        "fn": 2307
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "xgb_D",
+      "auprc": 0.30882705928454685,
+      "auroc": 0.8385461654476637,
+      "accuracy": 0.9336875503279489,
+      "specificity": 0.944486725016124,
+      "precision": 0.2348199390641535,
+      "recall": 0.4755210645578712,
+      "macro_f1_0_5": 0.3059022781505884,
+      "cv_ap_mean": 0.29695872070474794,
+      "cv_ap_sd": 0.001128192303391864,
+      "per_seed": {
+        "7": 0.2978823213435984,
+        "21": 0.2957034140657765,
+        "42": 0.298033140930765,
+        "84": 0.29580242806481344,
+        "100": 0.29737229911878643
+      },
+      "confusion": {
+        "tp": 3351,
+        "tn": 132311,
+        "fp": 7315,
+        "fn": 2320
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "lgbm_A",
+      "auprc": 0.2528367419087412,
+      "auroc": 0.8094169689198496,
+      "accuracy": 0.9393793402479059,
+      "specificity": 0.9530522899888152,
+      "precision": 0.24015994753170036,
+      "recall": 0.36074893852818557,
+      "macro_f1_0_5": 0.27718435550030784,
+      "cv_ap_mean": 0.2516809457669366,
+      "cv_ap_sd": 0.0032954985303367324,
+      "per_seed": {
+        "7": 0.2574020536743783,
+        "21": 0.25153858713475674,
+        "42": 0.25024908235665916,
+        "84": 0.24975126752197846,
+        "100": 0.24946373814691042
+      },
+      "confusion": {
+        "tp": 2944,
+        "tn": 133545,
+        "fp": 6081,
+        "fn": 2727
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "lgbm_B",
+      "auprc": 0.29637954623823043,
+      "auroc": 0.8258132849586343,
+      "accuracy": 0.9488495977205311,
+      "specificity": 0.963098016223098,
+      "precision": 0.2988004536851239,
+      "recall": 0.3684955710002642,
+      "macro_f1_0_5": 0.32072117263695604,
+      "cv_ap_mean": 0.2832113756377057,
+      "cv_ap_sd": 0.0014961610811155609,
+      "per_seed": {
+        "7": 0.2853806381820313,
+        "21": 0.28326230704165356,
+        "42": 0.2824338446335836,
+        "84": 0.28363033037550733,
+        "100": 0.28134975795575273
+      },
+      "confusion": {
+        "tp": 2962,
+        "tn": 134903,
+        "fp": 4723,
+        "fn": 2709
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "lgbm_C",
+      "auprc": 0.27646066435684397,
+      "auroc": 0.8279120094445424,
+      "accuracy": 0.9031982766333785,
+      "specificity": 0.9108729664735815,
+      "precision": 0.17302959937553392,
+      "recall": 0.546477854223878,
+      "macro_f1_0_5": 0.25221954454812795,
+      "cv_ap_mean": 0.2691136510192022,
+      "cv_ap_sd": 0.002342986592221443,
+      "per_seed": {
+        "7": 0.2714356322968047,
+        "21": 0.27049758117724143,
+        "42": 0.27009605868717895,
+        "84": 0.2679305668557023,
+        "100": 0.26560841607908375
+      },
+      "confusion": {
+        "tp": 3585,
+        "tn": 127647,
+        "fp": 11979,
+        "fn": 2086
+      },
+      "max_metric_difference": 0.0
+    },
+    {
+      "key": "lgbm_D",
+      "auprc": 0.31053132430322494,
+      "auroc": 0.8429847228194061,
+      "accuracy": 0.9236598140360778,
+      "specificity": 0.9326110489793744,
+      "precision": 0.21386187491251393,
+      "recall": 0.5150894752128065,
+      "macro_f1_0_5": 0.2931560845565358,
+      "cv_ap_mean": 0.29973097800377524,
+      "cv_ap_sd": 0.0013601182165124798,
+      "per_seed": {
+        "7": 0.29942002447692845,
+        "21": 0.2983425002783984,
+        "42": 0.3019790225473553,
+        "84": 0.2997490163770246,
+        "100": 0.2991643263391693
+      },
+      "confusion": {
+        "tp": 3525,
+        "tn": 130680,
+        "fp": 8946,
+        "fn": 2146
+      },
+      "max_metric_difference": 0.0
+    }
+  ],
+  "labels": [
+    {
+      "label": "acidic",
+      "positives": 8,
+      "ap": 0.39877308141169127,
+      "f1": 0.4166666666666667
+    },
+    {
+      "label": "aldehydic",
+      "positives": 37,
+      "ap": 0.37031351036547777,
+      "f1": 0.37037037037037035
+    },
+    {
+      "label": "almond",
+      "positives": 24,
+      "ap": 0.2426038511613194,
+      "f1": 0.28865979381443296
+    },
+    {
+      "label": "amber",
+      "positives": 24,
+      "ap": 0.35183163920157723,
+      "f1": 0.32098765432098764
+    },
+    {
+      "label": "animal like",
+      "positives": 38,
+      "ap": 0.24916859137877537,
+      "f1": 0.22695035460992907
+    },
+    {
+      "label": "anisic",
+      "positives": 25,
+      "ap": 0.38886920407378134,
+      "f1": 0.345679012345679
+    },
+    {
+      "label": "apple",
+      "positives": 91,
+      "ap": 0.4537796217779765,
+      "f1": 0.46006389776357826
+    },
+    {
+      "label": "apricot",
+      "positives": 15,
+      "ap": 0.28347556580965033,
+      "f1": 0.1415929203539823
+    },
+    {
+      "label": "aromatic",
+      "positives": 29,
+      "ap": 0.07266814229788851,
+      "f1": 0.1308411214953271
+    },
+    {
+      "label": "balsamic",
+      "positives": 101,
+      "ap": 0.4740262815061661,
+      "f1": 0.4222873900293255
+    },
+    {
+      "label": "banana",
+      "positives": 39,
+      "ap": 0.2627153049745995,
+      "f1": 0.3252032520325203
+    },
+    {
+      "label": "berry",
+      "positives": 49,
+      "ap": 0.20457810305034993,
+      "f1": 0.20077220077220076
+    },
+    {
+      "label": "brandy",
+      "positives": 11,
+      "ap": 0.20019671789174795,
+      "f1": 0.14814814814814814
+    },
+    {
+      "label": "burnt",
+      "positives": 37,
+      "ap": 0.25455420158395575,
+      "f1": 0.29333333333333333
+    },
+    {
+      "label": "buttery",
+      "positives": 29,
+      "ap": 0.1559282161647659,
+      "f1": 0.25477707006369427
+    },
+    {
+      "label": "camphoraceous",
+      "positives": 31,
+      "ap": 0.30437610097763024,
+      "f1": 0.2830188679245283
+    },
+    {
+      "label": "caramel",
+      "positives": 5,
+      "ap": 0.03935576767784643,
+      "f1": 0.07407407407407407
+    },
+    {
+      "label": "celery",
+      "positives": 6,
+      "ap": 0.015523778495811071,
+      "f1": 0.0
+    },
+    {
+      "label": "cheesy",
+      "positives": 34,
+      "ap": 0.39326941887643235,
+      "f1": 0.3230769230769231
+    },
+    {
+      "label": "cherry",
+      "positives": 16,
+      "ap": 0.16634406334162746,
+      "f1": 0.2
+    },
+    {
+      "label": "chocolate",
+      "positives": 18,
+      "ap": 0.1632110067863517,
+      "f1": 0.13333333333333333
+    },
+    {
+      "label": "cinnamon",
+      "positives": 9,
+      "ap": 0.18993830986227359,
+      "f1": 0.2
+    },
+    {
+      "label": "citrus",
+      "positives": 97,
+      "ap": 0.4805921579784841,
+      "f1": 0.45751633986928103
+    },
+    {
+      "label": "clean",
+      "positives": 18,
+      "ap": 0.05258704445999633,
+      "f1": 0.10526315789473684
+    },
+    {
+      "label": "cocoa",
+      "positives": 19,
+      "ap": 0.28736676514191833,
+      "f1": 0.26666666666666666
+    },
+    {
+      "label": "coconut",
+      "positives": 20,
+      "ap": 0.5094698860906148,
+      "f1": 0.358974358974359
+    },
+    {
+      "label": "coffee",
+      "positives": 25,
+      "ap": 0.4147550133395176,
+      "f1": 0.30434782608695654
+    },
+    {
+      "label": "cooling",
+      "positives": 12,
+      "ap": 0.11171682525686766,
+      "f1": 0.16666666666666666
+    },
+    {
+      "label": "creamy",
+      "positives": 40,
+      "ap": 0.13510918385017484,
+      "f1": 0.15789473684210525
+    },
+    {
+      "label": "cucumber",
+      "positives": 18,
+      "ap": 0.7038111381297403,
+      "f1": 0.5714285714285714
+    },
+    {
+      "label": "dairy",
+      "positives": 19,
+      "ap": 0.12674484837540084,
+      "f1": 0.21359223300970873
+    },
+    {
+      "label": "dry",
+      "positives": 31,
+      "ap": 0.04857930913467441,
+      "f1": 0.1111111111111111
+    },
+    {
+      "label": "earthy",
+      "positives": 96,
+      "ap": 0.3002824844806459,
+      "f1": 0.32448377581120946
+    },
+    {
+      "label": "ethereal",
+      "positives": 92,
+      "ap": 0.5096212839009815,
+      "f1": 0.4482758620689655
+    },
+    {
+      "label": "fatty",
+      "positives": 145,
+      "ap": 0.5529378168342065,
+      "f1": 0.4975845410628019
+    },
+    {
+      "label": "fermented",
+      "positives": 33,
+      "ap": 0.4861357321896351,
+      "f1": 0.40384615384615385
+    },
+    {
+      "label": "floral",
+      "positives": 374,
+      "ap": 0.6508136021593124,
+      "f1": 0.6333711691259932
+    },
+    {
+      "label": "fresh",
+      "positives": 128,
+      "ap": 0.2910905998561052,
+      "f1": 0.3006535947712418
+    },
+    {
+      "label": "fruity",
+      "positives": 511,
+      "ap": 0.794976296939636,
+      "f1": 0.7141535615171137
+    },
+    {
+      "label": "garlic",
+      "positives": 26,
+      "ap": 0.6739168938882093,
+      "f1": 0.5882352941176471
+    },
+    {
+      "label": "geranium",
+      "positives": 14,
+      "ap": 0.3538071028114244,
+      "f1": 0.21875
+    },
+    {
+      "label": "gourmand",
+      "positives": 7,
+      "ap": 0.3500202869975258,
+      "f1": 0.17142857142857143
+    },
+    {
+      "label": "grape",
+      "positives": 31,
+      "ap": 0.3078249720541551,
+      "f1": 0.23140495867768596
+    },
+    {
+      "label": "grapefruit",
+      "positives": 15,
+      "ap": 0.32208555348829726,
+      "f1": 0.18518518518518517
+    },
+    {
+      "label": "grassy",
+      "positives": 11,
+      "ap": 0.1154668452295833,
+      "f1": 0.2
+    },
+    {
+      "label": "green",
+      "positives": 404,
+      "ap": 0.6225103933463965,
+      "f1": 0.6100966702470462
+    },
+    {
+      "label": "hay",
+      "positives": 22,
+      "ap": 0.2134926642776183,
+      "f1": 0.21176470588235294
+    },
+    {
+      "label": "herbal",
+      "positives": 256,
+      "ap": 0.4022606918480848,
+      "f1": 0.42879019908116384
+    },
+    {
+      "label": "honey",
+      "positives": 37,
+      "ap": 0.3229049286929149,
+      "f1": 0.2553191489361702
+    },
+    {
+      "label": "hyacinth",
+      "positives": 16,
+      "ap": 0.08826524436736069,
+      "f1": 0.13333333333333333
+    },
+    {
+      "label": "jasmin",
+      "positives": 40,
+      "ap": 0.2901715370509167,
+      "f1": 0.2900763358778626
+    },
+    {
+      "label": "lactonic",
+      "positives": 8,
+      "ap": 0.0779660587865205,
+      "f1": 0.17647058823529413
+    },
+    {
+      "label": "lavender",
+      "positives": 8,
+      "ap": 0.21383042401901634,
+      "f1": 0.16666666666666666
+    },
+    {
+      "label": "leafy",
+      "positives": 36,
+      "ap": 0.129485308817946,
+      "f1": 0.13793103448275862
+    },
+    {
+      "label": "leathery",
+      "positives": 15,
+      "ap": 0.20102396781073162,
+      "f1": 0.30434782608695654
+    },
+    {
+      "label": "lemon",
+      "positives": 11,
+      "ap": 0.253671504582349,
+      "f1": 0.20689655172413793
+    },
+    {
+      "label": "lily",
+      "positives": 20,
+      "ap": 0.0750317285839919,
+      "f1": 0.09230769230769231
+    },
+    {
+      "label": "marine",
+      "positives": 6,
+      "ap": 0.054120044312498866,
+      "f1": 0.0
+    },
+    {
+      "label": "medicinal",
+      "positives": 33,
+      "ap": 0.3361337631400493,
+      "f1": 0.3684210526315789
+    },
+    {
+      "label": "melon",
+      "positives": 37,
+      "ap": 0.3680157088247271,
+      "f1": 0.3150684931506849
+    },
+    {
+      "label": "metallic",
+      "positives": 34,
+      "ap": 0.11761552957245133,
+      "f1": 0.1780821917808219
+    },
+    {
+      "label": "milky",
+      "positives": 8,
+      "ap": 0.06802599275398277,
+      "f1": 0.0821917808219178
+    },
+    {
+      "label": "minty",
+      "positives": 66,
+      "ap": 0.5556958104976497,
+      "f1": 0.47058823529411764
+    },
+    {
+      "label": "muguet",
+      "positives": 10,
+      "ap": 0.08290520347488178,
+      "f1": 0.125
+    },
+    {
+      "label": "mushroom",
+      "positives": 27,
+      "ap": 0.2451003044191394,
+      "f1": 0.24561403508771928
+    },
+    {
+      "label": "musk like",
+      "positives": 22,
+      "ap": 0.5177584412306115,
+      "f1": 0.4642857142857143
+    },
+    {
+      "label": "musty",
+      "positives": 59,
+      "ap": 0.10922561945156792,
+      "f1": 0.16153846153846155
+    },
+    {
+      "label": "narcissus",
+      "positives": 2,
+      "ap": 0.013459408808246018,
+      "f1": 0.0
+    },
+    {
+      "label": "neroli",
+      "positives": 7,
+      "ap": 0.24257897138788626,
+      "f1": 0.4
+    },
+    {
+      "label": "nutty",
+      "positives": 74,
+      "ap": 0.3564488790437301,
+      "f1": 0.31417624521072796
+    },
+    {
+      "label": "oily",
+      "positives": 136,
+      "ap": 0.3339615600162963,
+      "f1": 0.3741648106904232
+    },
+    {
+      "label": "onion",
+      "positives": 35,
+      "ap": 0.6632554959013712,
+      "f1": 0.5046728971962616
+    },
+    {
+      "label": "orange",
+      "positives": 21,
+      "ap": 0.4389777339825223,
+      "f1": 0.3137254901960784
+    },
+    {
+      "label": "orris",
+      "positives": 25,
+      "ap": 0.31412834175005266,
+      "f1": 0.35135135135135137
+    },
+    {
+      "label": "peach",
+      "positives": 19,
+      "ap": 0.3773729128916887,
+      "f1": 0.2153846153846154
+    },
+    {
+      "label": "pear",
+      "positives": 43,
+      "ap": 0.2597651686126836,
+      "f1": 0.31952662721893493
+    },
+    {
+      "label": "phenolic",
+      "positives": 43,
+      "ap": 0.5959934890560045,
+      "f1": 0.4268292682926829
+    },
+    {
+      "label": "pine",
+      "positives": 25,
+      "ap": 0.550307512324348,
+      "f1": 0.5294117647058824
+    },
+    {
+      "label": "pineapple",
+      "positives": 52,
+      "ap": 0.5334704090389132,
+      "f1": 0.40609137055837563
+    },
+    {
+      "label": "plum",
+      "positives": 14,
+      "ap": 0.1291221492567235,
+      "f1": 0.18181818181818182
+    },
+    {
+      "label": "popcorn",
+      "positives": 3,
+      "ap": 0.9166666666666665,
+      "f1": 0.46153846153846156
+    },
+    {
+      "label": "potato",
+      "positives": 8,
+      "ap": 0.3265176372604138,
+      "f1": 0.2962962962962963
+    },
+    {
+      "label": "powdery",
+      "positives": 42,
+      "ap": 0.22918650612498415,
+      "f1": 0.22624434389140272
+    },
+    {
+      "label": "pungent",
+      "positives": 47,
+      "ap": 0.32276390389346465,
+      "f1": 0.3163265306122449
+    },
+    {
+      "label": "raspberry",
+      "positives": 10,
+      "ap": 0.02337506439725722,
+      "f1": 0.0
+    },
+    {
+      "label": "roasted",
+      "positives": 50,
+      "ap": 0.47160528104010385,
+      "f1": 0.44047619047619047
+    },
+    {
+      "label": "rooty",
+      "positives": 11,
+      "ap": 0.17985138410704343,
+      "f1": 0.2727272727272727
+    },
+    {
+      "label": "rose",
+      "positives": 97,
+      "ap": 0.46622188398061354,
+      "f1": 0.42990654205607476
+    },
+    {
+      "label": "rum",
+      "positives": 15,
+      "ap": 0.37451275261181927,
+      "f1": 0.3125
+    },
+    {
+      "label": "sandalwood",
+      "positives": 11,
+      "ap": 0.4248359948818514,
+      "f1": 0.43478260869565216
+    },
+    {
+      "label": "savoury",
+      "positives": 23,
+      "ap": 0.2174652599623658,
+      "f1": 0.32967032967032966
+    },
+    {
+      "label": "sharp",
+      "positives": 20,
+      "ap": 0.13755768648626684,
+      "f1": 0.1592920353982301
+    },
+    {
+      "label": "smoky",
+      "positives": 22,
+      "ap": 0.3588591917264392,
+      "f1": 0.34782608695652173
+    },
+    {
+      "label": "soapy",
+      "positives": 11,
+      "ap": 0.036797463253301514,
+      "f1": 0.03773584905660377
+    },
+    {
+      "label": "sour",
+      "positives": 16,
+      "ap": 0.2926091356257579,
+      "f1": 0.25806451612903225
+    },
+    {
+      "label": "spicy",
+      "positives": 127,
+      "ap": 0.3698318523962442,
+      "f1": 0.36097560975609755
+    },
+    {
+      "label": "strawberry",
+      "positives": 17,
+      "ap": 0.09842900665645254,
+      "f1": 0.05405405405405406
+    },
+    {
+      "label": "sulfurous",
+      "positives": 71,
+      "ap": 0.7637861090847169,
+      "f1": 0.7021276595744681
+    },
+    {
+      "label": "sweet",
+      "positives": 327,
+      "ap": 0.4368890657969574,
+      "f1": 0.45958429561200925
+    },
+    {
+      "label": "tea",
+      "positives": 13,
+      "ap": 0.029003477493752403,
+      "f1": 0.04
+    },
+    {
+      "label": "terpenic",
+      "positives": 11,
+      "ap": 0.46947962704615037,
+      "f1": 0.5185185185185185
+    },
+    {
+      "label": "tobacco",
+      "positives": 30,
+      "ap": 0.23605706339883523,
+      "f1": 0.2857142857142857
+    },
+    {
+      "label": "tropical fruit",
+      "positives": 79,
+      "ap": 0.2700433366824025,
+      "f1": 0.30612244897959184
+    },
+    {
+      "label": "vanilla",
+      "positives": 28,
+      "ap": 0.3073479000749452,
+      "f1": 0.2653061224489796
+    },
+    {
+      "label": "vegetable",
+      "positives": 59,
+      "ap": 0.29700064552481203,
+      "f1": 0.308300395256917
+    },
+    {
+      "label": "violet",
+      "positives": 23,
+      "ap": 0.3796945047242238,
+      "f1": 0.3170731707317073
+    },
+    {
+      "label": "warm",
+      "positives": 26,
+      "ap": 0.04176147603273387,
+      "f1": 0.07079646017699115
+    },
+    {
+      "label": "waxy",
+      "positives": 105,
+      "ap": 0.3898035144268956,
+      "f1": 0.4148936170212766
+    },
+    {
+      "label": "woody",
+      "positives": 240,
+      "ap": 0.6106959345073807,
+      "f1": 0.5745454545454546
+    }
+  ],
+  "all_negative_accuracy": 0.9609696001982146,
+  "dimensions": {
+    "morgan": [
+      6686,
+      2048
+    ],
+    "descriptors": [
+      6686,
+      8
+    ]
+  },
+  "all_zero_target_rows": {
+    "training": 11,
+    "test": 4
+  },
+  "sources": {
+    "goodscents": {
+      "rows": 4626,
+      "missing_identity": 0,
+      "invalid_smiles": 0,
+      "multifragment": 183,
+      "empty_labels": 4,
+      "unmapped_labels": 335,
+      "invalid_behavior": 0,
+      "accepted": 4104
+    },
+    "ifra": {
+      "rows": 1146,
+      "missing_identity": 0,
+      "invalid_smiles": 0,
+      "multifragment": 28,
+      "empty_labels": 0,
+      "unmapped_labels": 0,
+      "invalid_behavior": 0,
+      "accepted": 1118
+    },
+    "leffingwell": {
+      "rows": 3522,
+      "missing_identity": 0,
+      "invalid_smiles": 0,
+      "multifragment": 0,
+      "empty_labels": 0,
+      "unmapped_labels": 114,
+      "invalid_behavior": 0,
+      "accepted": 3408
+    },
+    "arctander": {
+      "rows": 3102,
+      "missing_identity": 278,
+      "invalid_smiles": 0,
+      "multifragment": 102,
+      "empty_labels": 209,
+      "unmapped_labels": 73,
+      "invalid_behavior": 0,
+      "accepted": 2440
+    },
+    "sigma": {
+      "rows": 941,
+      "missing_identity": 204,
+      "invalid_smiles": 0,
+      "multifragment": 0,
+      "empty_labels": 0,
+      "unmapped_labels": 30,
+      "invalid_behavior": 0,
+      "accepted": 707
+    }
+  },
+  "training_support": {
+    "min": 32,
+    "max": 1987,
+    "below120": 66
+  },
+  "appendix_checks": [
+    {
+      "algorithm": "xgb",
+      "checked_labels": 109,
+      "result": "all displayed AP agree within rounding"
+    },
+    {
+      "algorithm": "lgbm",
+      "checked_labels": 109,
+      "result": "all displayed AP agree within rounding"
+    }
+  ],
+  "source_hashes": {
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\2.Isi\\Bab1.tex": "740956683408ed83b98d6a7b3fc887e1ae9816465d7d6a5be354e473fff329ce",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\2.Isi\\Bab2.tex": "d0d429c40b0cbac2104942c72fa62ffd04f84631052d48d6b507ee1b7dd43b51",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\2.Isi\\Bab3.tex": "2f55a5222d54d1e05d3db82573b01a44f5cd6c1b03046322889d9b692b843dc1",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\2.Isi\\Bab4.tex": "a89d1e9ba5a58b73952cfd416b6a06db0fd1ed90eb4d554b8a2218bec5b7da43",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\2.Isi\\Bab5.tex": "adf95232eb69bc660a15ba5b1f70723ebeb9eaf60e6fac25f2181359e0c0c9f0",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\settings.tex": "0accd123c62a2cb81621c48ed3ad0f63bd35b6f56872af9fa53968d5e4cf6e01",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\pustaka.bib": "02561dea5ea7a86bb3cbab8afc4f2f93e4a4c724d01794a70b4d2ba047e68d4e",
+    "C:\\Users\\ACER\\Documents\\Marvel\\Skripsi\\Laporan Skripsi\\2521_skripsi_Marvel_Kevin_Nathanael\\src\\3.Akhir\\rincian_evaluasi.tex": "139f90c334c5c3ebcb7f9a28ecc13310165bb0d9c32d41276e207c56360b5cd4"
+  },
+  "split_check": {
+    "groups": 5363,
+    "largest_group": 38,
+    "group_overlap": 0,
+    "identical_morgan2048_overlap": 0
+  },
+  "feature_identical_groups": {
+    "groups": 638,
+    "molecules": 1520,
+    "conflicting_groups": 616,
+    "conflicting_molecules": 1474
+  },
+  "label_selection": {
+    "dictionary": 184,
+    "selected": 109
+  },
+  "citations": {
+    "active_cited_keys": 31,
+    "bibliography_entries": 33,
+    "missing": [],
+    "unused": [
+      "lipton2014",
+      "sklearnthreshold2026"
+    ]
+  }
+}

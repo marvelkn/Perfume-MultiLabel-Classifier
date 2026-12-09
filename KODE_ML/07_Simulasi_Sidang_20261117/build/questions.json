@@ -1,0 +1,786 @@
+{
+  "penguji1": [
+    {
+      "id": "P1-01",
+      "level": "Mudah",
+      "question": "Jelaskan penelitian Anda dalam satu menit. Apa input, proses, dan keluarannya?",
+      "ideal": [
+        "Saya membandingkan XGBoost dan LightGBM pada delapan kandidat, dengan Morgan 2.048 bit, tambahan delapan deskriptor, serta baseline dan Optuna.",
+        "Inputnya struktur satu molekul dalam SMILES. Targetnya 109 label aroma dari 6.686 molekul hasil kurasi lima sumber Pyrfume.",
+        "LightGBM D terpilih berdasarkan macro AP validasi. Essenza menampilkan hasil melalui API lokal pada komputer."
+      ],
+      "explanation": "Penguji mengecek apakah kamu bisa merangkum masalah, rancangan, hasil, dan implementasi tanpa tenggelam di detail parameter.",
+      "followup": "Jika hanya menjelaskan aplikasi: “Apa pertanyaan ilmiah yang Anda jawab melalui eksperimen?”",
+      "source": "L1, L3, L4, L5"
+    },
+    {
+      "id": "P1-02",
+      "level": "Mudah",
+      "question": "Mengapa aroma satu molekul dirumuskan sebagai klasifikasi multi-label?",
+      "ideal": [
+        "Satu molekul bisa mempunyai beberapa catatan aroma sekaligus, misalnya fruity dan sweet.",
+        "Setiap label menjadi target biner tersendiri. Label tidak saling meniadakan.",
+        "Keluaran berupa 109 skor dan keputusan per label, bukan satu kelas tunggal."
+      ],
+      "explanation": "Multi-label mengikuti sifat anotasi data. Mengubahnya menjadi satu kelas akan membuang sebagian catatan aroma.",
+      "followup": "Jika menjawab “karena kelasnya banyak”: “Apa bedanya dengan multiclass yang juga mempunyai banyak kelas?”",
+      "source": "L2: Klasifikasi Multi-Label"
+    },
+    {
+      "id": "P1-03",
+      "level": "Mudah",
+      "question": "Masalah apa yang mendorong penelitian ini?",
+      "ideal": [
+        "Struktur molekul dapat dipakai untuk mempelajari catatan aroma, tetapi data sumber berbeda format, istilah, dan kelengkapannya.",
+        "Label sangat tidak seimbang. Accuracy tinggi belum menjamin model menemukan label positif.",
+        "Saya menguji manfaat gabungan Morgan dan delapan deskriptor serta konfigurasi hasil optimasi pada pembagian data yang sama."
+      ],
+      "explanation": "Konteks parfum menjelaskan kegunaan topiknya, sedangkan masalah yang benar-benar diuji adalah klasifikasi aroma berbasis struktur.",
+      "followup": "Jika mengklaim menggantikan perfumer: “Di mana evaluasi sensori atau manfaat pengguna yang mendukung klaim itu?”",
+      "source": "L1: Latar Belakang; L4: Dataset"
+    },
+    {
+      "id": "P1-04",
+      "level": "Mudah",
+      "question": "Apa research gap dan kontribusi penelitian Anda dibandingkan Suh?",
+      "ideal": [
+        "Suh menguji Morgan dan delapan deskriptor sebagai representasi terpisah. Saya menguji tambahan deskriptor pada Morgan serta baseline dan hasil Optuna.",
+        "Kontribusi empirisnya perbandingan delapan kandidat pada kohort dan split yang sama, termasuk temuan AP naik tetapi sebagian metrik keputusan menurun.",
+        "Kontribusi teknisnya integrasi model asli dengan Essenza serta pemeriksaan kesesuaian keluaran. Tidak ada klaim algoritma baru atau superioritas lintas studi."
+      ],
+      "explanation": "Gap harus spesifik terhadap rancangan pembanding. Jangan mengatakan gabungan fitur atau Optuna belum pernah digunakan oleh siapa pun.",
+      "followup": "Jika menjawab “lebih akurat daripada Suh”: “Apakah dataset, label, dan perhitungan AUPRC-nya identik?”",
+      "source": "L1, L2: Penelitian Terdahulu; L5: Kontribusi"
+    },
+    {
+      "id": "P1-05",
+      "level": "Mudah",
+      "question": "Apa rumusan masalah dan tujuan penelitian Anda?",
+      "ideal": [
+        "Pertama, bagaimana mengimplementasikan kedua algoritma dengan Morgan, tambahan delapan deskriptor, dan optimasi Optuna.",
+        "Kedua, bagaimana kinerja algoritma pada setiap kondisi fitur dan optimasi berdasarkan validasi dan test.",
+        "Tujuan implementasi dijawab oleh pipeline dan integrasi. Tujuan evaluasi dijawab oleh hasil delapan kandidat dan kontras antar-kondisi."
+      ],
+      "explanation": "Penguji ingin melihat bahwa kesimpulan menjawab pertanyaan awal, bukan bergeser menjadi sekadar pembangunan aplikasi.",
+      "followup": "Jika hanya menyebut “mencari model terbaik”: “Terbaik menurut metrik dan prosedur apa?”",
+      "source": "L1: Rumusan Masalah dan Tujuan; L5"
+    },
+    {
+      "id": "P1-06",
+      "level": "Mudah",
+      "question": "Sumber data Anda apa, dan mengapa memilih lima sumber tersebut?",
+      "ideal": [
+        "GoodScents, IFRA 2019, Leffingwell, Arctander 1960, dan Sigma-Aldrich 2014 melalui arsip tetap Pyrfume.",
+        "Sumber menyediakan catatan aroma serta pengenal yang dapat dihubungkan dengan struktur molekul.",
+        "Ini batas sumber operasional penelitian. Saya belum membuktikan lima sumber paling lengkap atau paling representatif, dan belum memverifikasi semua molekul dipakai dalam parfum."
+      ],
+      "explanation": "Ketersediaan struktur dan anotasi membuat sumber dapat diproses ulang. Alasan itu berbeda dari pembuktian mutu sensori.",
+      "followup": "Jika menganggap Pyrfume satu dataset homogen: “Format dan cara penghubungan identitas antar-sumber sama atau berbeda?”",
+      "source": "L3: Pemilihan Lima Sumber; K1"
+    },
+    {
+      "id": "P1-07",
+      "level": "Mudah",
+      "question": "Berapa data dan label akhir, serta bagaimana pembagiannya?",
+      "ideal": [
+        "13.337 baris awal menjadi 11.777 baris diterima, lalu 6.686 molekul unik setelah penggabungan struktur yang sama.",
+        "Terdapat 5.363 kelompok. Split menghasilkan 5.353 molekul training dan 1.333 molekul test.",
+        "Dari 184 istilah kamus, 109 lolos seleksi berdasarkan training. Baris sumber, molekul, kelompok, dan label merupakan satuan yang berbeda."
+      ],
+      "explanation": "Rantai angka menunjukkan kamu memahami asal dataset, bukan hanya hafal angka abstrak.",
+      "followup": "Jika menyebut 13.337 molekul unik: “Mengapa jumlahnya berkurang 5.091 setelah 11.777 baris diterima?”",
+      "source": "L4: Dataset dan Penyiapan Fitur; K1"
+    },
+    {
+      "id": "P1-08",
+      "level": "Mudah",
+      "question": "Apa yang dimaksud SMILES, dan mengapa rumus C2H6O belum cukup untuk prediksi?",
+      "ideal": [
+        "SMILES menyatakan struktur, termasuk atom, ikatan, percabangan, dan cincin.",
+        "C2H6O bisa merujuk etanol dengan CCO atau dimetil eter dengan COC.",
+        "Essenza meminta konfirmasi satu struktur sebelum menghitung fitur dan prediksi."
+      ],
+      "explanation": "Model membutuhkan struktur yang menentukan fitur. Jumlah atom saja tidak menentukan hubungan ikatan.",
+      "followup": "Jika langsung memilih etanol: “Bagaimana mencegah aplikasi memprediksi struktur yang salah ketika rumusnya ambigu?”",
+      "source": "L2: SMILES; L4: Implementasi; A1"
+    },
+    {
+      "id": "P1-09",
+      "level": "Mudah",
+      "question": "Apa arti kondisi A, B, C, dan D?",
+      "ideal": [
+        "A: Morgan 2.048 bit, baseline 100 pohon. B: Morgan ditambah delapan deskriptor, baseline 100 pohon.",
+        "C: Morgan dengan Optuna. D: Morgan ditambah delapan deskriptor dengan Optuna.",
+        "Empat kondisi diterapkan pada dua algoritma, sehingga ada delapan kandidat. A/C tetap menggunakan RDKit untuk menghitung Morgan."
+      ],
+      "explanation": "Kode kondisi harus dikuasai karena hampir seluruh tabel hasil dan pertanyaan lanjutan menggunakannya.",
+      "followup": "Jika mengatakan A tanpa RDKit: “Pustaka apa yang menghitung Morgan pada kondisi A?”",
+      "source": "L3: Rancangan Penelitian; K2"
+    },
+    {
+      "id": "P1-10",
+      "level": "Mudah",
+      "question": "Model mana yang dipilih, dan apa hasil utamanya?",
+      "ideal": [
+        "LightGBM D terpilih dengan mean macro AP validasi 0,299731 dan SD sampel 0,001360.",
+        "Macro AP test 0,310531 dan macro AUROC test 0,842985.",
+        "Macro F1 pada ambang 0,5 sebesar 0,293156. LightGBM B mempunyai F1 lebih tinggi, 0,320721. Pemilihan tetap mengikuti AP validasi."
+      ],
+      "explanation": "Sebutkan metrik, bagian data, dan ambangnya. AP validasi dan AP test mempunyai fungsi berbeda.",
+      "followup": "Jika menyebut akurasi 31%: “Apakah macro AP sama dengan proporsi keputusan yang benar?”",
+      "source": "L4: Perbandingan Delapan Kandidat; K3"
+    },
+    {
+      "id": "P1-11",
+      "level": "Menengah",
+      "question": "Jelaskan preprocessing dari catatan sumber sampai target multi-hot.",
+      "ideal": [
+        "Hubungkan catatan aroma dengan struktur memakai Stimulus, CID, atau CAS sesuai sumber. Jangan menggabungkan berdasarkan posisi baris.",
+        "Periksa kelengkapan dan SMILES satu fragmen, kanonisasi, normalisasi istilah dan alias, lalu keluarkan baris tanpa label yang terpetakan.",
+        "Gabungkan SMILES kanonik sama dengan union label dan simpan provenance. Bentuk kelompok dan split, kemudian seleksi kolom label dari training."
+      ],
+      "explanation": "Urutan penting: dukungan label harus menghitung molekul unik pada training, bukan banyaknya rekaman mentah.",
+      "followup": "Jika mengisi SMILES kosong dengan dugaan: “Apa bukti bahwa struktur hasil pengisian masih merupakan molekul yang sama?”",
+      "source": "L3: Pengumpulan dan Penyiapan Data; K1"
+    },
+    {
+      "id": "P1-12",
+      "level": "Menengah",
+      "question": "Bagaimana 184 istilah menjadi 109 label? Mengapa memakai batas 30?",
+      "ideal": [
+        "Kamus berisi 184 istilah yang ditemukan pada tiga kolom IFRA 2019. Seleksi sesudah split mensyaratkan minimal 30 positif dan dua negatif pada training.",
+        "Semua yang memenuhi syarat digunakan. Sebanyak 75 istilah gugur karena dukungan positif training kurang dari 30.",
+        "Batas 30 mempunyai preseden di Suh tetapi merupakan keputusan operasional. Saya tidak menguji beberapa batas atau membuktikannya optimal. Kelayakan fold diperiksa tersendiri."
+      ],
+      "explanation": "184 adalah ruang pemetaan istilah, sedangkan 109 adalah target yang cukup didukung menurut aturan penelitian.",
+      "followup": "Jika mengatakan 109 mengikuti Saini: “Apakah jumlah itu ditetapkan sebelum membaca frekuensi training?”",
+      "source": "L3: Seleksi Label; L4: Tahap Seleksi; K1"
+    },
+    {
+      "id": "P1-13",
+      "level": "Menengah",
+      "question": "Bagaimana Morgan radius 2 dengan 2.048 bit merepresentasikan molekul?",
+      "ideal": [
+        "Lingkungan atom hingga dua ikatan diproses menjadi pengenal pola, lalu hashing memetakan pola ke posisi bit.",
+        "Bit 1 menunjukkan ada pola yang mengaktifkan posisi itu. Satu posisi dapat menampung pola berbeda akibat collision.",
+        "Vanilin pada contoh laporan mempunyai 25 bit aktif dan 2.023 bit nol. Bit bukan label aroma, jumlah atom, atau probabilitas."
+      ],
+      "explanation": "Vektornya jarang terisi karena jumlah pola satu molekul jauh lebih sedikit daripada 2.048 posisi yang tersedia.",
+      "followup": "Jika menganggap satu bit satu gugus unik: “Bagaimana hash collision memengaruhi penafsiran bit tersebut?”",
+      "source": "L2: Representasi; L3: Ekstraksi Fitur; K2"
+    },
+    {
+      "id": "P1-14",
+      "level": "Menengah",
+      "question": "Delapan deskriptor apa yang ditambahkan dan apa informasi tambahannya?",
+      "ideal": [
+        "MolWt, MolLogP, NumHDonors, NumHAcceptors, TPSA, NumRotatableBonds, HeavyAtomCount, dan RingCount.",
+        "Fitur merangkum ukuran, polaritas, kecenderungan partisi, ikatan hidrogen, fleksibilitas, dan cincin sebagai pelengkap pola lokal Morgan.",
+        "Kondisi B/D mempunyai 2.056 fitur float32. Manfaat dinilai untuk paket delapan fitur, belum untuk setiap deskriptor secara terpisah."
+      ],
+      "explanation": "Jelaskan peran tiap fitur dengan bahasa biasa. Hubungan biologis yang masuk akal belum membuktikan sebab peningkatan AP.",
+      "followup": "Jika menunjuk MolLogP sebagai penyebab utama: “Di mana ablasi atau analisis yang mengisolasi pengaruh MolLogP?”",
+      "source": "L2: Makna Deskriptor; L3: Ekstraksi Fitur; K2"
+    },
+    {
+      "id": "P1-15",
+      "level": "Menengah",
+      "question": "Mengapa fitur tidak distandardisasi?",
+      "ideal": [
+        "Model pohon memisahkan sampel memakai ambang pada fitur masing-masing, sehingga perbedaan skala tidak otomatis membuat fitur bernilai besar lebih dominan.",
+        "Morgan dipakai sebagai bit dan delapan deskriptor sebagai angka asli, semuanya disimpan float32.",
+        "Saya tidak melakukan eksperimen penskalaan, sehingga alasannya sifat pemisahan model pohon, bukan bukti hasil perbandingan standardisasi."
+      ],
+      "explanation": "Jangan menjawab semua algoritma bebas dari masalah skala. Alasan ini khusus pilihan model dan transformasi pada penelitianmu.",
+      "followup": "Jika mengatakan scaling pasti tidak pernah mengubah hasil: “Apakah pendekatan histogram, presisi numerik, dan transformasi nonmonoton selalu identik?”",
+      "source": "L3: Ekstraksi Fitur; K2"
+    },
+    {
+      "id": "P1-16",
+      "level": "Menengah",
+      "question": "Mengapa menggunakan Binary Relevance?",
+      "ideal": [
+        "Binary Relevance memungkinkan kedua algoritma biner dipakai secara konsisten untuk 109 label.",
+        "Setiap label mendapat model sendiri, bobot kelas sendiri, serta validasi berkelompok per label.",
+        "Pendekatan ini tidak mempelajari dependensi antarlabel secara eksplisit. Classifier Chains merupakan alternatif, tetapi tidak dibandingkan dalam eksperimen ini."
+      ],
+      "explanation": "Ini alasan rancangan yang mudah ditelusuri, bukan bukti Binary Relevance paling unggul untuk semua data aroma.",
+      "followup": "Jika mengklaim independensi aroma secara biologis: “Apakah independensi model membuktikan label fruity dan sweet tidak berkaitan?”",
+      "source": "L2: Klasifikasi Multi-Label; L3: Model"
+    },
+    {
+      "id": "P1-17",
+      "level": "Menengah",
+      "question": "Mengapa memakai pembagian kelompok, bukan random split per molekul?",
+      "ideal": [
+        "Struktur tanpa stereokimia sama atau fingerprint Morgan historis 1.024 bit identik masuk komponen kelompok yang sama, termasuk hubungan berantai.",
+        "GroupShuffleSplit memisahkan seluruh kelompok. Tidak ditemukan overlap kelompok atau Morgan 2.048 identik pada train dan test.",
+        "Aturan ini mengurangi kebocoran identitas atau fitur identik. Molekul dengan scaffold sama atau kemiripan parsial masih dapat melintasi split."
+      ],
+      "explanation": "Kelompok menjaga contoh yang praktis sulit dibedakan oleh representasi agar tidak tersebar pada dua partisi.",
+      "followup": "Jika mengatakan sudah bebas seluruh leakage: “Apakah scaffold dan seluruh pasangan struktur mirip juga dipisahkan?”",
+      "source": "L3: Pembagian Data; K1, K4"
+    },
+    {
+      "id": "P1-18",
+      "level": "Menengah",
+      "question": "Bagaimana ketidakseimbangan label ditangani?",
+      "ideal": [
+        "Setiap klasifier memakai bobot sampel seimbang, w_c = N/(2N_c), dari bagian pelatihan label tersebut.",
+        "Bobot dihitung ulang pada training setiap fold dan seluruh training untuk model final. Validasi dan test tidak dipakai menghitung bobot.",
+        "Macro AP memberi bobot yang sama kepada tiap label saat evaluasi. Tidak ada eksperimen tanpa bobot, sehingga manfaat kausal pembobotan belum diuji."
+      ],
+      "explanation": "Pembobotan memengaruhi pelatihan, sedangkan macro averaging memengaruhi cara merangkum evaluasi. Keduanya berbeda tahap.",
+      "followup": "Jika hanya mengatakan “pakai macro”: “Apa yang berubah dalam loss saat fitting model?”",
+      "source": "L2: Pembobotan; L3: Model; K5"
+    },
+    {
+      "id": "P1-19",
+      "level": "Menengah",
+      "question": "Apa yang dilakukan Optuna dalam satu trial?",
+      "ideal": [
+        "Satu kombinasi hiperparameter dipakai bersama oleh seluruh model label pada studi algoritma dan representasi tersebut.",
+        "Trial menilai 109 label dengan lima fold, berarti 545 fitting biner jika trial selesai, lalu merata-ratakan AP fold dan label.",
+        "Empat studi C/D dibatasi delapan jam per studi, memakai TPESampler seed 42, tanpa early stopping dan pruning."
+      ],
+      "explanation": "Optuna memilih konfigurasi dari evaluasi validasi, bukan memberi 109 parameter unik sekaligus atau langsung mengoptimalkan test.",
+      "followup": "Jika menjawab 109 studi terpisah: “Apakah recipe.json berbeda untuk setiap label atau satu recipe per kandidat?”",
+      "source": "L3: Model dan Optuna; K6"
+    },
+    {
+      "id": "P1-20",
+      "level": "Menengah",
+      "question": "Apa fungsi Essenza dalam penelitian dan di mana model dijalankan?",
+      "ideal": [
+        "Essenza adalah implementasi pendukung untuk memilih struktur, mengirim SMILES, menampilkan skor/label, dan menyimpan hasil.",
+        "Komputer menjalankan FastAPI, RDKit, dan 109 model LightGBM asli. Android memakai koneksi USB melalui adb reverse.",
+        "Prediksi baru memerlukan PC dan layanan aktif. Riwayat tersimpan dapat dibuka pada HP. Pengujian teknis belum membuktikan manfaat bagi pengguna."
+      ],
+      "explanation": "Pisahkan antarmuka mobile dari lokasi komputasi. Implementasi aktif tidak menjalankan ONNX/TFLite di Android.",
+      "followup": "Jika menyebut aplikasi offline mandiri: “Apa yang terjadi saat layanan komputer dihentikan?”",
+      "source": "L3: Essenza; L4: Implementasi; A1, A2"
+    },
+    {
+      "id": "P1-21",
+      "level": "Sulit",
+      "question": "Tunjukkan urutan perhitungan skor validasi 0,299731. Apa yang dirata-ratakan?",
+      "ideal": [
+        "Untuk satu kandidat pada satu seed, AP dihitung pada validasi tiap fold untuk tiap label.",
+        "Rata-rata lima AP fold menghasilkan skor satu label, lalu rata-rata 109 label menghasilkan macro AP satu seed.",
+        "Rata-rata skor lima seed menjadi nilai seleksi. SD memakai ddof=1. Skor ini berbeda dari AP setelah seluruh prediksi OOF digabung."
+      ],
+      "explanation": "AP bukan operasi linear terhadap penggabungan sampel. Rata-rata AP fold bisa berbeda dari AP atas prediksi gabungan.",
+      "followup": "Jika menyebut satu AP untuk semua pasangan molekul-label: “Apakah itu masih macro per label? Mengapa pooling memberi hasil berbeda?”",
+      "source": "L3: Objektif dan Evaluasi; K4, K6"
+    },
+    {
+      "id": "P1-22",
+      "level": "Sulit",
+      "question": "Mengapa macro AP test bisa lebih tinggi daripada macro AP validasi?",
+      "ideal": [
+        "Validasi menilai banyak model fold yang dilatih pada sebagian training. Test menilai model final yang dilatih ulang pada seluruh 5.353 training.",
+        "Molekul dan distribusi anotasi penilaian berbeda. Test tidak memakai pengulangan lima seed/fold.",
+        "Selisih itu tidak otomatis membuktikan leakage atau membuktikan model membaik secara umum. Riwayat akses test tetap menjadi ancaman validitas."
+      ],
+      "explanation": "Nilai validasi dan test bukan pengukuran ulang objek yang persis sama. Hindari mengarang satu penyebab pasti dari dua skor agregat.",
+      "followup": "Jika menjawab karena test lebih mudah: “Analisis kesulitan atau distribusi apa yang sudah Anda lakukan untuk membuktikan itu?”",
+      "source": "L3: Pemilihan Model; L4: Validasi dan Test"
+    },
+    {
+      "id": "P1-23",
+      "level": "Sulit",
+      "question": "Mengapa AP dapat naik sementara F1 pada ambang 0,5 turun?",
+      "ideal": [
+        "AP menilai urutan skor pada berbagai ambang, sedangkan F1 menilai keputusan pada satu ambang.",
+        "LightGBM D vs B: AP test 0,310531 vs 0,296380. F1 0,293156 vs 0,320721. D mempunyai recall lebih tinggi dan precision lebih rendah.",
+        "Tuning mengoptimalkan AP validasi. Ambang 0,5 sama untuk perbandingan, belum tentu optimal atau terkalibrasi."
+      ],
+      "explanation": "Kemampuan mengurutkan molekul positif dan ketepatan label yang tampil pada satu aturan keputusan merupakan sasaran berbeda.",
+      "followup": "Jika ingin memperbaiki threshold memakai test: “Data mana yang semestinya dipakai menentukan threshold tanpa menyesuaikan diri pada test?”",
+      "source": "L4: Hasil Utama dan Kontras; K3"
+    },
+    {
+      "id": "P1-24",
+      "level": "Sulit",
+      "question": "Apa perbedaan teknis XGBoost dan LightGBM yang relevan untuk rancangan ini?",
+      "ideal": [
+        "Keduanya menambahkan pohon bertahap untuk memperbaiki loss. XGBoost memakai tree_method=hist pada penelitian ini. LightGBM memakai gbdt dan pertumbuhan leaf-wise.",
+        "Kendali kompleksitas LightGBM mencakup num_leaves, max_depth, dan min_child_samples. Pada XGBoost, min_child_weight membatasi jumlah Hessian dan gamma mensyaratkan perbaikan split.",
+        "Saya tidak mengasumsikan kapasitas setara hanya karena sama-sama 100 pohon. Versi, parameter efektif, dan anggaran dicatat."
+      ],
+      "explanation": "Jangan berhenti pada “LightGBM lebih cepat”. Penguji ingin mekanisme yang memengaruhi bentuk pohon dan ruang parameter.",
+      "followup": "Jika mengatakan min_child_weight sama dengan jumlah sampel: “Besaran matematis apa yang dijumlahkan di parameter XGBoost itu?”",
+      "source": "L2: Algoritma; L3: Baseline dan Ruang Pencarian; K5, K6"
+    },
+    {
+      "id": "P1-25",
+      "level": "Sulit",
+      "question": "Apa arti nol dalam target, dan bagaimana hal itu membatasi confusion matrix?",
+      "ideal": [
+        "Satu berarti label tercatat. Nol berarti tidak tercatat, bukan hasil sensori yang memastikan aroma tidak ada.",
+        "FP berarti prediksi positif yang tidak didukung anotasi, sehingga belum otomatis kesalahan persepsi yang terbukti.",
+        "FN berarti label tercatat yang tidak terpilih. Seluruh precision, recall, dan AP mengukur kesesuaian terhadap catatan yang tersedia."
+      ],
+      "explanation": "Dataset memberi target operasional untuk belajar, tetapi anotasinya belum menjadi ground truth sensori lengkap.",
+      "followup": "Jika mengatakan semua negatif pasti bukan aroma: “Bagaimana Anda memverifikasi seluruh nol melalui panel penciuman?”",
+      "source": "L3: Target Aroma; L4: Confusion dan Keterbatasan"
+    },
+    {
+      "id": "P1-26",
+      "level": "Sulit",
+      "question": "Bagaimana membaca learning curve Anda?",
+      "ideal": [
+        "Sumbu mendatar adalah jumlah pohon, bukan ukuran dataset. Kurva berasal dari lima fold seed 42 untuk 109 label.",
+        "Baseline menunjukkan AP training terus naik ketika validation mulai turun atau mendatar, sebagai indikasi overfitting.",
+        "Kurva tambahan tidak memakai test dan tidak memilih ulang jumlah pohon. Tuning belum membuktikan overfitting hilang."
+      ],
+      "explanation": "Istilah learning curve dalam laporan dipakai untuk kinerja terhadap iterasi boosting. Jelaskan sumbunya agar tidak disalahartikan sebagai kurva ukuran sampel.",
+      "followup": "Jika menunjuk puncak 850 pohon LightGBM D: “Mengapa model final tetap 1.100 pohon, dan apakah Anda melakukan early stopping?”",
+      "source": "L3: Visualisasi; L4: Learning Curve"
+    },
+    {
+      "id": "P1-27",
+      "level": "Sulit",
+      "question": "Apa bukti model pada layanan sama dengan model penelitian?",
+      "ideal": [
+        "Integritas 109 model dan kontrak urutan fitur serta label diperiksa. Model asli disalin tanpa fitting atau perubahan pohon.",
+        "Bukti tersimpan mencakup 32 vektor training tetap dan dua molekul, total 34 input × 109 = 3.706 skor.",
+        "Selisih absolut maksimum 0 dan perbedaan keputusan 0 pada pengujian tersebut. Ini bukti kesesuaian implementasi pada cakupan uji, bukan akurasi 100%."
+      ],
+      "explanation": "Identik dengan sumber artinya jalur implementasi mempertahankan hasil sumber. Kebenaran prediktif tetap dinilai pada dataset.",
+      "followup": "Jika menyebut semua senyawa pasti identik: “Apakah 34 input membuktikan seluruh kemungkinan SMILES dan versi pustaka?”",
+      "source": "L4: Verifikasi; A2, A3"
+    },
+    {
+      "id": "P1-28",
+      "level": "Sulit",
+      "question": "Apakah kenaikan setelah penambahan fitur berlaku untuk seluruh label?",
+      "ideal": [
+        "Rata-rata AP meningkat, dan kontras AP validasi tambahan deskriptor positif pada seluruh lima seed yang diperiksa.",
+        "Tabel AP per label memuat kenaikan dan penurunan. Peningkatan macro tidak menjamin peningkatan setiap label atau metrik.",
+        "Contoh ekstrem perlu dibaca bersama support. Popcorn AP 0,916667 hanya didukung tiga positif test."
+      ],
+      "explanation": "Agregat dapat membaik meskipun sebagian komponen memburuk. Hindari mengganti klaim rata-rata menjadi klaim universal.",
+      "followup": "Jika mengatakan semua label membaik: “Bagaimana menjelaskan baris label dengan delta negatif di lampiran?”",
+      "source": "L4: Pengaruh dan Variasi Label; L6; K3"
+    },
+    {
+      "id": "P1-29",
+      "level": "Sulit",
+      "question": "Bagaimana Anda menjawab jika penguji menilai kontribusinya hanya membandingkan dua library?",
+      "ideal": [
+        "Eksperimen bukan hanya pemanggilan model. Saya menyusun kurasi multi-sumber yang dapat ditelusuri, seleksi label training, pemisahan kelompok, dan delapan kondisi terkontrol.",
+        "Hasil menunjukkan trade-off yang spesifik: tambahan fitur dan tuning meningkatkan AP, sementara tuning menurunkan F1 pada ambang tetap.",
+        "Kontribusi berada pada bukti empiris dan integrasi teknis yang terverifikasi. Saya tidak mengklaim metode boosting atau optimasi baru."
+      ],
+      "explanation": "Jawaban yang defensibel menunjukkan keputusan dan bukti penelitian tanpa membesar-besarkan kebaruan.",
+      "followup": "Jika menekankan aplikasi saja: “Apa temuan ilmiah yang masih bernilai ketika aplikasi tidak dibahas?”",
+      "source": "L5: Kontribusi; L3, L4"
+    },
+    {
+      "id": "P1-30",
+      "level": "Sulit",
+      "question": "Jika penelitian dilanjutkan, apa prioritas pertama dan mengapa?",
+      "ideal": [
+        "Prioritas metodologis adalah evaluasi pada data eksternal yang belum pernah diperiksa, dengan perbaikan validasi pemilihan parameter, misalnya nested CV.",
+        "Tinjauan pakar terhadap alias dan anotasi diperlukan untuk memperbaiki keandalan target. Scaffold split menjawab jenis generalisasi struktur yang berbeda.",
+        "Pengembangan aplikasi berikutnya memerlukan evaluasi pengguna dan operasional. Prioritas ini usulan, belum hasil eksperimen yang dikerjakan."
+      ],
+      "explanation": "Pilih perbaikan yang menjawab ancaman terbesar pada kesimpulan, bukan langsung menambah kompleksitas model.",
+      "followup": "Jika menjawab langsung pakai deep learning: “Masalah riwayat akses test dan anotasi akan selesai hanya dengan model lebih besar?”",
+      "source": "L4: Keterbatasan; L5: Saran"
+    }
+  ],
+  "penguji2": [
+    {
+      "id": "P2-01",
+      "level": "Mudah",
+      "question": "Judul menyebut parfum. Apakah model Anda bisa meramalkan aroma satu botol parfum?",
+      "ideal": [
+        "Cakupan yang diuji adalah label aroma satu molekul terhubung dengan struktur diketahui.",
+        "Interaksi campuran, konsentrasi, volatilitas dinamis, stabilitas, serta keamanan formula tidak dievaluasi.",
+        "Konteks parfum memberi arah penggunaan potensial bahan pewangi. Model belum membuktikan prediksi aroma produk parfum."
+      ],
+      "explanation": "Ini jebakan batas cakupan. Jangan memperluas klaim molekul tunggal menjadi campuran hanya karena aplikasi bertema parfum.",
+      "followup": "Jika mengatakan bisa menggabungkan dua SMILES: “Apakah daftar dua fragmen merupakan satu molekul baru? Di mana data campurannya?”",
+      "source": "L1: Batasan; L3: Validasi Masukan"
+    },
+    {
+      "id": "P2-02",
+      "level": "Mudah",
+      "question": "Jika semuanya diprediksi negatif dan accuracy lebih tinggi, mengapa model Anda masih berguna?",
+      "ideal": [
+        "Pembanding seluruh label negatif mendapat accuracy 0,960970 tetapi recall dan macro F1 nol.",
+        "LightGBM D accuracy 0,923660 tetapi menemukan sebagian anotasi positif. Tugas penelitian memprioritaskan pemeringkatan label positif.",
+        "Accuracy sendiri tidak menilai kemampuan menemukan aroma yang jarang tercatat. Nilai praktis bagi pengguna tetap belum diukur."
+      ],
+      "explanation": "Banyak nol membuat strategi pasif tampak baik pada accuracy. Itu alasan membaca beberapa metrik dengan fungsi yang jelas.",
+      "followup": "Jika menganggap accuracy negatif tinggi bukti gagal total: “Metrik apa yang menghukum kegagalan menemukan semua contoh positif?”",
+      "source": "L4: Hasil Utama; K3"
+    },
+    {
+      "id": "P2-03",
+      "level": "Mudah",
+      "question": "Di aplikasi ada Ethereal 95,3%. Apakah orang pasti mencium Ethereal dengan peluang 95,3%?",
+      "ideal": [
+        "Angka itu skor keluaran model label Ethereal yang ditampilkan sebagai persen.",
+        "Model belum dikalibrasi sebagai peluang persepsi manusia. Skor juga bukan intensitas atau kadar bahan.",
+        "Setiap label dinilai sendiri. Jumlah seluruh skor tidak harus 100%."
+      ],
+      "explanation": "Format persen mudah membuat pengguna mengira itu peluang pasti atau komposisi parfum. Jelaskan unit maknanya.",
+      "followup": "Jika menjawab peluang terkalibrasi: “Apa data kalibrasi dan hasil reliability atau evaluasi kalibrasinya?”",
+      "source": "L4: Implementasi; A1"
+    },
+    {
+      "id": "P2-04",
+      "level": "Mudah",
+      "question": "Mengapa sampel lebih sedikit daripada Suh tetapi labelnya justru 109, bukan 100?",
+      "ideal": [
+        "Jumlah label mengikuti kamus, aturan pemetaan, dan frekuensi training, bukan perbandingan lurus dengan jumlah molekul.",
+        "Suh melaporkan 200 kandidat dan 100 memenuhi batas frekuensi. Penelitian ini mulai dari 184 istilah dan memperoleh 109 dari training.",
+        "Perbedaannya tidak membuktikan anotasi lebih baik atau cakupan aroma lebih lengkap. Pengaruh tiap aturan kurasi terhadap selisih jumlah belum dikuantifikasi."
+      ],
+      "explanation": "Satu molekul dapat mendukung beberapa label. Kamus dan definisi label yang berbeda menghasilkan banyak label berbeda.",
+      "followup": "Jika mengklaim 109 otomatis lebih lengkap: “Apakah Anda sudah mencocokkan daftar istilah dan definisinya satu per satu?”",
+      "source": "L2: Penelitian Terdahulu; L3: Seleksi"
+    },
+    {
+      "id": "P2-05",
+      "level": "Mudah",
+      "question": "Anda menyebut model terbaik. Apakah LightGBM selalu lebih baik daripada XGBoost?",
+      "ideal": [
+        "Terbaik berarti rata-rata macro AP validasi tertinggi di antara delapan kandidat yang diuji.",
+        "LightGBM D mengungguli XGBoost D sebesar 0,002772 pada mean AP validasi dalam eksperimen ini.",
+        "Belum ada uji signifikansi, data eksternal, atau pembandingan seluruh konfigurasi. Kesimpulan tidak berlaku universal."
+      ],
+      "explanation": "Penguji menguji batas generalisasi klaim “terbaik”, bukan meminta kamu menyangkal hasil yang benar-benar diamati.",
+      "followup": "Jika menjawab selalu: “Mengapa Suh menonjolkan Morgan-XGBoost pada rancangannya?”",
+      "source": "L4: Validasi; L5: Simpulan"
+    },
+    {
+      "id": "P2-06",
+      "level": "Mudah",
+      "question": "Apakah lima seed berarti Anda mempunyai lima dataset independen?",
+      "ideal": [
+        "Tidak. Molekul training dan test tetap. Seed 7, 21, 42, 84, dan 100 mengubah pembagian fold training.",
+        "random_state model tetap 42. Studi tuning juga tidak diulang lima kali dari awal.",
+        "SD menggambarkan variasi split yang diperiksa, bukan interval kepercayaan independen atau seluruh variasi pipeline."
+      ],
+      "explanation": "Kelima pengulangan berbagi banyak sampel, sehingga tidak boleh diperlakukan sebagai lima eksperimen independen sepenuhnya.",
+      "followup": "Jika mengklaim kepastian statistik dari SD kecil: “Variasi seed model, pencarian, dan kohort sudah masuk di SD itu?”",
+      "source": "L3: Pembagian Data; L4: Validasi; K4"
+    },
+    {
+      "id": "P2-07",
+      "level": "Mudah",
+      "question": "Apakah kanonisasi SMILES menyelesaikan seluruh persoalan kimia pada data?",
+      "ideal": [
+        "Kanonisasi menyeragamkan penulisan struktur menurut RDKit.",
+        "Penelitian tidak menetralkan muatan, menyeragamkan tautomer/protonasi, atau mengambil fragmen terbesar secara otomatis.",
+        "Stereokimia disimpan pada SMILES, tetapi Morgan model tidak memasukkan kiralitas. Validitas sintaks struktur belum membuktikan kelayakan domain aroma."
+      ],
+      "explanation": "Tulisan yang konsisten dan standardisasi kimia menyeluruh merupakan operasi berbeda dengan konsekuensi yang berbeda.",
+      "followup": "Jika mengklaim semua struktur ekuivalen sudah digabung: “Bagaimana perlakuan tautomer dan stereoisomer?”",
+      "source": "L3: Pencocokan Identitas dan Struktur; K1, K2"
+    },
+    {
+      "id": "P2-08",
+      "level": "Mudah",
+      "question": "Apakah 82 tes frontend berarti prediksi aromanya benar?",
+      "ideal": [
+        "Tes frontend menilai logika dan alur antarmuka, sebagian menggunakan layanan prediksi tiruan.",
+        "Tes API dan integritas serta parity model memberi bukti kesesuaian teknis yang berbeda.",
+        "Kualitas prediktif berasal dari evaluasi dataset. Validasi sensori dan manfaat pengguna belum tersedia."
+      ],
+      "explanation": "Lulus pengujian perangkat lunak menjawab apakah program bekerja sesuai kontrak, bukan apakah labelnya benar secara sensori.",
+      "followup": "Jika menyamakan keduanya: “Tes mana yang membandingkan prediksi dengan panel penciuman independen?”",
+      "source": "L4: Hasil Pengujian Fungsional; A2, A3"
+    },
+    {
+      "id": "P2-09",
+      "level": "Mudah",
+      "question": "Mengapa memilih XGBoost dan LightGBM, bukan langsung neural network?",
+      "ideal": [
+        "Keduanya model boosting pohon yang relevan dengan fitur tabular/fingerprint dan menjadi pijakan studi terdahulu yang dipakai.",
+        "Rancangan menguji perbedaan algoritma, representasi, dan optimasi pada protokol yang sama.",
+        "Penelitian tidak membandingkan neural network, GNN, atau seluruh keluarga model. Pilihan ini pembatasan ruang eksperimen, bukan bukti model lain tidak cocok."
+      ],
+      "explanation": "Alasan metode boleh menggabungkan kecocokan representasi dan fokus komparasi. Hindari alasan hasil yang belum diuji.",
+      "followup": "Jika menjawab neural network pasti butuh jutaan data: “Apakah ada eksperimen atau sumber pada skripsi yang mendukung batas itu?”",
+      "source": "L1: Latar Belakang; L2: Penelitian Terdahulu"
+    },
+    {
+      "id": "P2-10",
+      "level": "Mudah",
+      "question": "Apa satu klaim yang sengaja Anda batasi walaupun angkanya terlihat meyakinkan?",
+      "ideal": [
+        "Saya tidak menyatakan lebih unggul dari Suh karena kohort, label, split, konfigurasi, dan definisi AUPRC/AP berbeda.",
+        "Saya tidak mengubah skor AP menjadi persen akurasi atau skor aplikasi menjadi intensitas aroma.",
+        "Saya juga menyatakan hasil eksploratori karena akses test terdahulu dan validasi belum nested."
+      ],
+      "explanation": "Penguji ingin melihat kemampuan menilai bukti secara jujur. Pilih satu klaim lalu jelaskan alasan pembatasannya.",
+      "followup": "Jika hanya berkata “semua penelitian ada keterbatasan”: “Keterbatasan mana yang paling langsung memengaruhi simpulan Anda?”",
+      "source": "L4: Komparasi dan Keterbatasan; L5"
+    },
+    {
+      "id": "P2-11",
+      "level": "Menengah",
+      "question": "Model dipilih sebelum test, tetapi test pernah diakses sebelumnya. Apakah pembekuan keputusan menghapus bias?",
+      "ideal": [
+        "Pembekuan mencegah pemilihan ulang berdasarkan test pada tahap akhir yang dicatat.",
+        "Pembekuan tidak menghapus informasi test yang mungkin memengaruhi keputusan pengembangan sebelumnya.",
+        "Karena itu hasil bersifat eksploratori. Evaluasi konfirmatori memerlukan data baru yang belum pernah diperiksa dan protokol yang ditetapkan sebelumnya."
+      ],
+      "explanation": "Jangan memakai timestamp selection_frozen sebagai bukti test benar-benar belum pernah dilihat sepanjang sejarah penelitian.",
+      "followup": "Jika menjawab sudah aman 100%: “Apakah protokol sebelum pembekuan juga belum dipengaruhi evaluasi pada test?”",
+      "source": "L1: Batasan; L3: Pemilihan; L4: Keterbatasan; K3"
+    },
+    {
+      "id": "P2-12",
+      "level": "Menengah",
+      "question": "Mengapa tetap memakai LightGBM D untuk aplikasi jika B menghasilkan F1 test lebih baik?",
+      "ideal": [
+        "Pilihan utama sudah ditentukan berdasarkan macro AP validasi, bukan F1 test.",
+        "Mengganti pilihan setelah membaca F1 test berarti menyesuaikan keputusan pada data penilaian akhir.",
+        "Jika sasaran produk adalah label positif yang tampil pada ambang tertentu, penelitian lanjutan perlu menetapkan sasaran itu sejak awal lalu memilih model/threshold melalui validasi terpisah."
+      ],
+      "explanation": "Hasil F1 B menunjukkan sasaran ranking dan keputusan aplikasi perlu dibedakan. Itu keterbatasan desain objektif, bukan alasan menyembunyikan skor B.",
+      "followup": "Jika berkata F1 tidak penting: “Aplikasi menampilkan label berdasarkan threshold. Bagaimana Anda menilai kecocokan objektif ranking dengan kebutuhan tersebut?”",
+      "source": "L4: Hasil Utama; L5: Simpulan"
+    },
+    {
+      "id": "P2-13",
+      "level": "Menengah",
+      "question": "Apakah tambahan deskriptor membuktikan bahwa sifat fisikokimia tertentu menyebabkan aroma?",
+      "ideal": [
+        "Eksperimen membandingkan kualitas prediksi dengan paket deskriptor tambahan.",
+        "B–A menjaga parameter baseline tetap, sehingga lebih jelas menilai tambahan paket fitur pada kondisi itu.",
+        "Belum ada ablasi per fitur, intervensi kimia, atau uji sensori yang mengisolasi mekanisme sebab-akibat. Hubungan prediktif tidak membuktikan penyebab aroma tertentu."
+      ],
+      "explanation": "Perbaikan prediksi dapat terjadi karena berbagai informasi yang saling berkorelasi. Jangan mengubahnya menjadi klaim mekanisme kimia.",
+      "followup": "Jika menonjolkan satu fitur: “Bagaimana memisahkan informasinya dari ukuran molekul atau fitur lain yang berkorelasi?”",
+      "source": "L3: Kontras Kondisi; L4: Pengaruh Deskriptor"
+    },
+    {
+      "id": "P2-14",
+      "level": "Menengah",
+      "question": "Seberapa adil delapan jam tuning ketika jumlah trial LightGBM jauh lebih banyak?",
+      "ideal": [
+        "Adil menurut kendala waktu operasional yang sama pada mesin dan prosedur yang dicatat, bukan jumlah evaluasi yang sama.",
+        "XGBoost C/D menyelesaikan 12/12 trial, LightGBM C/D 104/74. Durasi trial tergantung konfigurasi dan algoritma.",
+        "Hasil menilai pipeline dalam anggaran tersebut. Rancangan tidak mengisolasi kualitas algoritma dari efisiensi pencarian atau menjamin kapasitas setara."
+      ],
+      "explanation": "Keadilan eksperimen harus menyebut sumber daya yang disetarakan. Waktu sama dan trial sama menjawab pertanyaan berbeda.",
+      "followup": "Jika mengatakan sepenuhnya setara: “Bagaimana hasilnya mungkin berubah jika jumlah trial atau biaya komputasi per label disamakan?”",
+      "source": "L3: Optuna; L4: Hasil Optimasi; K6"
+    },
+    {
+      "id": "P2-15",
+      "level": "Menengah",
+      "question": "Mengapa delapan jam? Apa bukti tambahan empat jam bermanfaat?",
+      "ideal": [
+        "Delapan jam adalah batas operasional penelitian, bukan angka optimal dari teori.",
+        "Dalam jejak studi yang sama, hanya LightGBM D membaik dari AP tuning 0,300815 pada empat jam menjadi 0,301979 pada delapan jam, selisih 0,001164.",
+        "Tiga studi lain mempertahankan best score. Ini analisis retrospektif satu jejak, bukan eksperimen independen 4 vs 8 jam atau bukti peningkatan AP test."
+      ],
+      "explanation": "Bedakan “lebih banyak kesempatan mencari” dari “terbukti efisien dan menghasilkan generalisasi lebih baik”.",
+      "followup": "Jika mengklaim delapan jam selalu perlu: “Mengapa tiga studi lain tidak mendapat kenaikan best score?”",
+      "source": "L4: Perbandingan Titik Empat dan Delapan Jam"
+    },
+    {
+      "id": "P2-16",
+      "level": "Menengah",
+      "question": "Apakah threshold 0,5 sama adilnya bagi semua model berbobot kelas?",
+      "ideal": [
+        "Ambang itu menyamakan aturan keputusan untuk pelaporan, bukan menyamakan kalibrasi atau memaksimalkan F1 tiap model.",
+        "Pembobotan kelas dan konfigurasi dapat mengubah distribusi skor, sehingga titik 0,5 memiliki perilaku precision-recall berbeda.",
+        "Perbandingan AP tetap tidak bergantung pada ambang tersebut. Skor 0,5 belum berarti peluang nyata 50%."
+      ],
+      "explanation": "Kesamaan aturan tidak menjamin kesamaan titik operasi. Itulah sebabnya laporan menyajikan ranking dan keputusan secara terpisah.",
+      "followup": "Jika menolak semua perbandingan threshold tetap: “Informasi apa yang tetap sah dibandingkan, dan apa yang harus dibatasi?”",
+      "source": "L3: Evaluasi Akhir; L4: Hasil Utama"
+    },
+    {
+      "id": "P2-17",
+      "level": "Menengah",
+      "question": "Apakah aturan alias dapat mengubah arti target penelitian?",
+      "ideal": [
+        "Ya. Normalisasi ejaan lebih sempit daripada penyamaan makna aroma.",
+        "Contoh jasmine ke jasmin terutama varian penulisan, tetapi tropical ke tropical fruit menambah kekhususan. Animal ke animal like dan musk ke musk like juga perlu tinjauan.",
+        "Ada 31 aturan alias dan belum divalidasi pakar aroma. Audit kesesuaian kode belum membuktikan kesetaraan maknanya."
+      ],
+      "explanation": "Ini ancaman pada definisi target: program yang konsisten tetap dapat menjalankan aturan semantik yang kurang tepat.",
+      "followup": "Jika menjawab aturan benar karena tidak error: “Bagaimana pakar akan menilai apakah pasangan itu sinonim atau kategori berbeda?”",
+      "source": "L3: Penyeragaman Istilah; L4: Audit Token; K1"
+    },
+    {
+      "id": "P2-18",
+      "level": "Menengah",
+      "question": "Ada 6.494 istilah tidak terpetakan. Apakah berarti 6.494 molekul dibuang?",
+      "ideal": [
+        "Angka itu jumlah kemunculan token, berasal dari 498 istilah berbeda setelah normalisasi.",
+        "Sebanyak 3.898 baris tetap diterima karena mempunyai label lain yang cocok. Sebanyak 552 baris ditolak karena tidak ada label terpetakan.",
+        "Baris diterima tidak berarti semua catatan aromanya masuk target. Kehilangan sebagian anotasi menambah keterbatasan kelengkapan label."
+      ],
+      "explanation": "Penguji menguji grain data: token, baris, dan molekul tidak boleh dipertukarkan.",
+      "followup": "Jika menganggap semua anotasi diterima utuh: “Apa target model untuk istilah yang tidak masuk kamus?”",
+      "source": "L4: Hasil Pemetaan Istilah; K1"
+    },
+    {
+      "id": "P2-19",
+      "level": "Menengah",
+      "question": "Mengapa masih mempertahankan molekul yang seluruh 109 targetnya nol?",
+      "ideal": [
+        "Sebelum seleksi, molekul mempunyai sedikitnya satu label yang terpetakan. Label itu bisa gugur karena dukungan training kurang dari 30.",
+        "Seleksi mengurangi kolom target dan mempertahankan kohort. Ada 11 baris training dan empat test yang menjadi seluruhnya nol.",
+        "Baris tersebut bukan molekul yang terbukti tidak beraroma. Evaluasi mengikuti definisi label tidak tercatat pada target terpilih."
+      ],
+      "explanation": "Menghapus baris berdasarkan hasil seleksi label akan mengubah populasi eksperimen. Mempertahankannya juga harus dijelaskan secara ilmiah.",
+      "followup": "Jika menyebutnya odorless: “Apakah sumber benar-benar mencatat label odorless, atau hanya semua target terpilih menjadi nol?”",
+      "source": "L3: Seleksi Label; L4: Kelompok, Label, dan Fitur"
+    },
+    {
+      "id": "P2-20",
+      "level": "Menengah",
+      "question": "Apa arti 616 kelompok fitur identik tetapi kombinasi label berbeda?",
+      "ideal": [
+        "Pada fitur gabungan, 616 kelompok mencakup 1.474 molekul dengan fitur persis sama tetapi target berbeda.",
+        "Model deterministik dengan masukan sama menghasilkan skor sama, sehingga representasi itu tidak dapat membedakan seluruh target dalam kelompok tersebut.",
+        "Penyebabnya dapat berkaitan dengan representasi yang mengabaikan stereokimia dan perbedaan anotasi, tetapi peran masing-masing kasus belum dipastikan secara sensori."
+      ],
+      "explanation": "Ini batas informasi masukan. Menambah kapasitas model tidak menciptakan informasi yang tidak tersedia dalam fitur.",
+      "followup": "Jika menganggap semua pasti salah: “Apakah targetnya berbeda pada semua label? Apa yang benar-benar bisa disimpulkan dari konflik sebagian label?”",
+      "source": "L4: Pembagian Kelompok, Label, dan Fitur; K1, K2"
+    },
+    {
+      "id": "P2-21",
+      "level": "Sulit",
+      "question": "Apakah Anda benar-benar membuktikan TPE menemukan parameter terbaik XGBoost?",
+      "ideal": [
+        "Konfigurasi terbaik XGBoost C dan D muncul pada trial indeks 2, masih dalam 10 trial awal.",
+        "Setelah trial awal, sampler memanfaatkan hasil terdahulu. Namun best XGBoost pada run ini berasal dari fase awal pencarian, bukan bukti keberhasilan fase adaptif TPE.",
+        "Tidak ada kontrol random/grid search dan hanya 12 trial selesai per studi XGBoost. Klaim sahnya adalah konfigurasi hasil proses Optuna terbaik di antara trial selesai."
+      ],
+      "explanation": "Penguji menguji apakah label “optimasi Bayesian” dipakai terlalu luas untuk menjelaskan hasil yang sebenarnya ditemukan saat inisialisasi.",
+      "followup": "Jika menyebut seluruh trial dikendalikan TPE adaptif: “Apa arti n_startup_trials=10 menurut konfigurasi dan dokumentasi yang digunakan?”",
+      "source": "L3: Model dan Optuna; L4: Hasil Optimasi; K6"
+    },
+    {
+      "id": "P2-22",
+      "level": "Sulit",
+      "question": "Apakah D–C mengisolasi pengaruh delapan deskriptor?",
+      "ideal": [
+        "D–C membandingkan representasi tambahan pada anggaran tuning yang sama, tetapi studi terpisah dapat menghasilkan parameter berbeda.",
+        "LightGBM C dan D memang memiliki parameter berbeda. Karena itu selisihnya mencakup fitur dan konfigurasi hasil pencarian.",
+        "XGBoost C/D kebetulan memperoleh recipe yang sama pada run ini. B–A pada baseline menjadi kontras yang lebih langsung untuk paket fitur dengan parameter tetap."
+      ],
+      "explanation": "“Sama anggaran” bukan “sama parameter”. Jelaskan apa yang benar-benar dikendalikan di setiap kontras.",
+      "followup": "Jika mengatakan desain faktorial murni memisahkan semua efek: “Bagaimana Anda memisahkan interaksi fitur dengan hasil tuning?”",
+      "source": "L3: Rancangan; L4: Parameter Terpilih dan Kontras"
+    },
+    {
+      "id": "P2-23",
+      "level": "Sulit",
+      "question": "Mengapa repeated CV Anda bukan nested CV? Seperti apa perbaikannya?",
+      "ideal": [
+        "Parameter dipilih dengan CV pengembangan seed 42, lalu dinilai ulang pada lima seed dengan kohort training yang sama. Salah satunya tetap seed 42.",
+        "Tidak ada loop luar yang seluruh data penilaiannya terpisah dari pencarian parameter dalam loop tersebut.",
+        "Pada nested CV, setiap outer training menjalankan pemilihan parameter melalui inner CV, lalu parameter terpilih dinilai pada outer validation yang tidak digunakan pencarian. Kelompok harus dijaga pada dua tingkat."
+      ],
+      "explanation": "Mengganti seed menambah pandangan terhadap split, tetapi bukan pengganti pemisahan tugas seleksi dan estimasi generalisasi.",
+      "followup": "Jika menganggap lima seed sudah outer loop: “Apakah parameter dituning ulang tanpa melihat outer validation untuk setiap seed atau fold luar?”",
+      "source": "L2: Optimasi dan Pemisahan; L3: Validasi; K4, K6"
+    },
+    {
+      "id": "P2-24",
+      "level": "Sulit",
+      "question": "Selisih AP validasi D hanya 0,002772 dan positif pada lima seed. Apakah signifikan?",
+      "ideal": [
+        "Data menunjukkan arah selisih konsisten pada pembagian yang diperiksa.",
+        "Penelitian tidak menjalankan uji signifikansi. Lima skor memakai kohort yang sama dan saling bergantung, sehingga tidak boleh langsung diperlakukan sebagai lima sampel independen.",
+        "Saya menyimpulkan ranking deskriptif berdasarkan kriteria seleksi, bukan signifikansi atau efek praktis yang sudah dibuktikan."
+      ],
+      "explanation": "SD kecil dan lima tanda positif memberi informasi variasi yang terbatas. Keduanya tidak otomatis menghasilkan p-value yang sah.",
+      "followup": "Jika langsung mengusulkan t-test biasa: “Apa unit independensi dan bagaimana dependensi fold atau kelompok akan ditangani?”",
+      "source": "L4: Validasi; L5: Batas Simpulan"
+    },
+    {
+      "id": "P2-25",
+      "level": "Sulit",
+      "question": "Bagaimana membedakan macro F1, micro F1, dan F1 dari mean precision-recall?",
+      "ideal": [
+        "Macro F1 menghitung F1 tiap label lalu merata-ratakannya dengan bobot sama.",
+        "Micro F1 menjumlahkan TP, FP, dan FN seluruh label sebelum menghitung F1.",
+        "Rumus F1 bersifat nonlinear. Memasukkan mean precision dan mean recall ke rumus F1 umumnya tidak menghasilkan macro F1 yang dilaporkan."
+      ],
+      "explanation": "Tabel confusion gabungan adalah bahan untuk micro. Ringkasan macro memerlukan hitungan atau metrik tiap label.",
+      "followup": "Jika menghitung dari TP=3.525, FP=8.946, FN=2.146: “Angka F1 yang Anda dapat merupakan micro atau macro, dan mengapa?”",
+      "source": "L2: Macro F1; L4: Confusion Matrix; K3, K7"
+    },
+    {
+      "id": "P2-26",
+      "level": "Sulit",
+      "question": "Jelaskan AP tanpa menyebutnya sekadar luas di bawah kurva.",
+      "ideal": [
+        "AP satu label menjumlahkan precision pada setiap titik perubahan skor, dibobot oleh kenaikan recall: Σ ΔR × P.",
+        "AP penelitian menggunakan average_precision_score. Ini berbeda dari luas PR dengan pendekatan trapesium.",
+        "Macro AP merata-ratakan AP per label. Frekuensi positif memengaruhi nilai dan kestabilan AP, sehingga AP lintas dataset tidak otomatis sebanding."
+      ],
+      "explanation": "Penjelasan ini membuktikan kamu memahami operasi evaluasi. AP menilai posisi contoh positif dalam urutan skor, bukan keputusan pada 0,5.",
+      "followup": "Jika menyamakan AUPRC Suh dan AP: “Apa bukti bahwa metode integrasi dan averaging yang digunakan kedua studi sama?”",
+      "source": "L2: Average Precision; L4: Komparasi; K7"
+    },
+    {
+      "id": "P2-27",
+      "level": "Sulit",
+      "question": "Mengapa memakai fingerprint 1.024 untuk kelompok ketika model memakai 2.048? Apakah itu kontradiksi?",
+      "ideal": [
+        "Aturan kelompok berasal dari split historis yang dibekukan dan dipertahankan agar kohort serta pembagian konsisten.",
+        "Fitur aktual v7 untuk model adalah Morgan 2.048 ditambah delapan deskriptor sesuai kondisi. Matriks 1.024+5 lama bukan fitur model aktif.",
+        "Pemisahan kelompok mencegah fingerprint identik melintasi split pada artefak aktual. Aturan belum menguji seluruh kemiripan scaffold, dan tidak dibuktikan optimal."
+      ],
+      "explanation": "Dua angka itu mempunyai peran berbeda: pembentukan kelompok dan representasi model. Sumber kode/artefak harus ditunjuk dengan benar.",
+      "followup": "Jika membuka train.npz lama dan menyimpulkan fitur model 1.029: “Di mana loader mengambil matriks fitur v7 dan memeriksa kesamaan indeks baris?”",
+      "source": "L3: Pembagian dan Ekstraksi; K1, K2, K4"
+    },
+    {
+      "id": "P2-28",
+      "level": "Sulit",
+      "question": "Jika baseline berada di luar search space, apakah tuning dijamin tidak lebih buruk?",
+      "ideal": [
+        "Tidak. XGBoost baseline learning_rate 0,3 di luar batas tuning 0,20. LightGBM baseline depth tidak terbatas dan reg_lambda 0 juga tidak sama dengan ruang pencarian.",
+        "C–A dan D–B membandingkan konfigurasi hasil pencarian terhadap baseline yang ditetapkan. Best trial bukan jaminan mengalahkan baseline, apalagi pada test atau semua metrik.",
+        "Hasil aktual AP meningkat, tetapi macro F1 0,5 turun pada seluruh kontras tuning. Kenaikan AP adalah hasil observasi, bukan sifat pasti Optuna."
+      ],
+      "explanation": "Optimasi mencari nilai terbaik pada ruang dan evaluasi tertentu. Ia tidak menjamin semua konfigurasi awal tersedia atau generalisasi ikut naik.",
+      "followup": "Jika berkata Optuna selalu memasukkan default: “Apakah trial awal 300 pohon dan learning_rate 0,05 sama dengan baseline 100 pohon?”",
+      "source": "L3: Baseline, Ruang Pencarian dan Trial Awal; L4: Kontras"
+    },
+    {
+      "id": "P2-29",
+      "level": "Sulit",
+      "question": "Bisakah model menerima setiap SMILES organik yang lolos validasi?",
+      "ideal": [
+        "Validasi struktur yang sah dan satu fragmen menjaga format masukan. Guard senyawa menolak beberapa contoh yang tidak didukung.",
+        "Guard belum menjadi applicability-domain test untuk memastikan seluruh molekul organik mirip cakupan training atau relevan sebagai bahan pewangi.",
+        "Model dapat menghasilkan angka pada masukan yang jauh dari data, tetapi keandalannya belum dibuktikan. Perlu evaluasi domain dan data eksternal tersendiri."
+      ],
+      "explanation": "Program bisa memproses masukan yang belum layak dipercayai secara prediktif. Kemampuan menghitung dan validitas ilmiah bukan hal yang sama.",
+      "followup": "Jika mengatakan lolos RDKit berarti prediksi valid: “Apa bukti bahwa representasi dan distribusinya tercakup oleh training?”",
+      "source": "L3: Validasi Masukan; L4: Keterbatasan; A1"
+    },
+    {
+      "id": "P2-30",
+      "level": "Sulit",
+      "question": "Jika dosen mengatakan “hasilnya masih rendah, jadi penelitian Anda gagal”, apa jawaban Anda?",
+      "ideal": [
+        "Tujuan penelitian adalah implementasi dan perbandingan yang terukur. Hasil memperlihatkan kondisi mana yang lebih baik menurut AP serta trade-off pada F1.",
+        "Saya mengakui AP test 0,310531 dan F1 0,293156 belum membuktikan kesiapan penggunaan nyata, terlebih dengan anotasi tidak lengkap dan bias evaluasi.",
+        "Nilai penelitiannya adalah bukti dan batas yang dapat ditelusuri, termasuk temuan negatif. Saya tidak menetapkan ambang keberhasilan praktis yang belum didukung evaluasi pengguna atau sensori."
+      ],
+      "explanation": "Jawab dengan tujuan, bukti, dan batas. Jangan membela skor dengan klaim dataset sulit yang dianggap sudah menjelaskan semua penyebab.",
+      "followup": "Jika mengklaim sudah cukup untuk industri: “Siapa yang menguji kecukupan itu, dengan tugas dan kriteria keberhasilan apa?”",
+      "source": "L1: Tujuan; L4: Hasil dan Keterbatasan; L5"
+    }
+  ]
+}

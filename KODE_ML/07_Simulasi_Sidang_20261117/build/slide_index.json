@@ -1,0 +1,167 @@
+[
+  {
+    "number": 1,
+    "title": "Judul dan identitas",
+    "backup": false
+  },
+  {
+    "number": 2,
+    "title": "Tantangan klasifikasi aroma molekul",
+    "backup": false
+  },
+  {
+    "number": 3,
+    "title": "Posisi terhadap penelitian terdahulu",
+    "backup": false
+  },
+  {
+    "number": 4,
+    "title": "Rumusan masalah dan tujuan",
+    "backup": false
+  },
+  {
+    "number": 5,
+    "title": "Cakupan penelitian",
+    "backup": false
+  },
+  {
+    "number": 6,
+    "title": "Alur penelitian",
+    "backup": false
+  },
+  {
+    "number": 7,
+    "title": "Kurasi lima sumber data",
+    "backup": false
+  },
+  {
+    "number": 8,
+    "title": "Seleksi label dan ketidakseimbangan",
+    "backup": false
+  },
+  {
+    "number": 9,
+    "title": "Representasi struktur dan sifat molekul",
+    "backup": false
+  },
+  {
+    "number": 10,
+    "title": "Pembagian berdasarkan kelompok molekul",
+    "backup": false
+  },
+  {
+    "number": 11,
+    "title": "Delapan kandidat eksperimen",
+    "backup": false
+  },
+  {
+    "number": 12,
+    "title": "Pemodelan dengan Binary Relevance",
+    "backup": false
+  },
+  {
+    "number": 13,
+    "title": "Rancangan dan biaya optimasi Optuna",
+    "backup": false
+  },
+  {
+    "number": 14,
+    "title": "Validasi, pemilihan, dan evaluasi akhir",
+    "backup": false
+  },
+  {
+    "number": 15,
+    "title": "LightGBM D terpilih berdasarkan validasi",
+    "backup": false
+  },
+  {
+    "number": 16,
+    "title": "Hasil test delapan kandidat",
+    "backup": false
+  },
+  {
+    "number": 17,
+    "title": "AP lebih tinggi, F1 pada 0,5 lebih rendah",
+    "backup": false
+  },
+  {
+    "number": 18,
+    "title": "Dampak fitur dan tuning pada test",
+    "backup": false
+  },
+  {
+    "number": 19,
+    "title": "Kurva terhadap jumlah pohon",
+    "backup": false
+  },
+  {
+    "number": 20,
+    "title": "Kinerja per label perlu dibaca bersama support",
+    "backup": false
+  },
+  {
+    "number": 21,
+    "title": "Perbandingan kontekstual dengan Suh",
+    "backup": false
+  },
+  {
+    "number": 22,
+    "title": "Arsitektur lokal Essenza",
+    "backup": false
+  },
+  {
+    "number": 23,
+    "title": "Pemilihan struktur dan hasil prediksi",
+    "backup": false
+  },
+  {
+    "number": 24,
+    "title": "Bukti pengujian implementasi",
+    "backup": false
+  },
+  {
+    "number": 25,
+    "title": "Keterbatasan dan arah pengembangan",
+    "backup": false
+  },
+  {
+    "number": 26,
+    "title": "Simpulan",
+    "backup": false
+  },
+  {
+    "number": 27,
+    "title": "Cadangan: mean dan SD AP validasi",
+    "backup": true
+  },
+  {
+    "number": 28,
+    "title": "Cadangan: parameter hasil Optuna",
+    "backup": true
+  },
+  {
+    "number": 29,
+    "title": "Cadangan: ruang pencarian hiperparameter",
+    "backup": true
+  },
+  {
+    "number": 30,
+    "title": "Cadangan: definisi dan agregasi metrik",
+    "backup": true
+  },
+  {
+    "number": 31,
+    "title": "Cadangan: confusion matrix dan accuracy",
+    "backup": true
+  },
+  {
+    "number": 32,
+    "title": "Cadangan: kurva XGBoost A dan D",
+    "backup": true
+  },
+  {
+    "number": 33,
+    "title": "Cadangan: referensi utama",
+    "backup": true
+  }
+]

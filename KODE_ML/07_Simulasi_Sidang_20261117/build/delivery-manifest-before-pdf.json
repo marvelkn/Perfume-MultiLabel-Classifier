@@ -1,0 +1,58 @@
+{
+  "files": {
+    "presentasi\\Simulasi_Sidang_Marvel_20261117_v2.pptx": {
+      "bytes": 586409,
+      "sha256": "ac99dff2b5feb30cc59f2251109a3c40a7013251bdb2339df2544c02d61fedb4"
+    },
+    "Paket_Simulasi_Sidang_Marvel_20261117.zip": {
+      "bytes": 638285,
+      "sha256": "13618469e20adfbf10d9822a75d5aa74b896149f676a6cfd70c43aadff9b599d"
+    },
+    "materi\\00_Mulai_di_Sini.md": {
+      "bytes": 3039,
+      "sha256": "8af98a272962f9ae5ac063da964c2eea698fb8c9bdf8aa7d9bf180ccd9283ed9"
+    },
+    "materi\\01_Audit_Skripsi.md": {
+      "bytes": 18263,
+      "sha256": "23e8a919f043b41ba2ca6cf8fda128942338a7fcc3d6c802e4a5ed78372d4c11"
+    },
+    "materi\\02_Simulasi_Orang_1.md": {
+      "bytes": 25572,
+      "sha256": "a82b7191de96ed8eb7ba27705c90f471a084dfccc37d5240740a30c678845357"
+    },
+    "materi\\03_Simulasi_Orang_2.md": {
+      "bytes": 26817,
+      "sha256": "054d76d001476e8ba980993f96d953db76da4ef4c79aa539881bf566c41b4fdb"
+    },
+    "materi\\04_Catatan_Persiapan.md": {
+      "bytes": 7795,
+      "sha256": "34625772dcd4b48778b94540eb3506bdd07ab7119c21bd43c5f638d93a524900"
+    },
+    "materi\\05_Peta_Sumber.md": {
+      "bytes": 7796,
+      "sha256": "521dbda23a38d6a6aa02226f58a97a62c40ddc41ad5cadfc2f050e07103ffcb9"
+    },
+    "materi\\06_Alur_Presentasi.md": {
+      "bytes": 13611,
+      "sha256": "3551c0d2b28cf411a7b97e4952d225b733dc3a91d2e326cb74b9cb26a7cbb402"
+    },
+    "materi\\Panduan_Simulasi.html": {
+      "bytes": 123149,
+      "sha256": "c2276dcaa708726b58bc15a648f20f0237f7d9da0a4860c86ba21a128d7f0872"
+    }
+  },
+  "checks": {
+    "questions": 60,
+    "ideal_points_per_question": 3,
+    "html_details_initially_closed": 60,
+    "pptx_slides": 33,
+    "hidden_backup_slides": 7,
+    "embedded_screenshots": 2,
+    "native_charts": 9
+  },
+  "limits": [
+    "No native PowerPoint application test",
+    "Headless browser visual check unavailable in sandbox; HTML structure and script syntax checked",
+    "Source report was not recompiled"
+  ]
+}
